@@ -10,6 +10,9 @@ object Main {
       balance: Int
   )
 
+  private val DepositAmount = 100
+  private val WithdrawAmount = 50
+
   val BankAccountComponent = ScalaComponent
     .builder[Unit]("BankAccount")
     .initialState(
@@ -25,19 +28,28 @@ object Main {
         <.button(
           ^.className := "btn-retirer",
           ^.disabled := state.balance < 50,
-          ^.onClick --> $.modState(state =>
+          // par convention en scala quand une fonction est le dernier argument, on peut remplacer les parenthèses par des accolades
+          // ^.onClick --> $.modState(state =>
+          // state.copy(
+          // balance = state.balance - 50
+          ^.onClick --> $.modState { state =>
             state.copy(
-              balance = state.balance - 50
+              balance = state.balance - WithdrawAmount
             )
-          ),
+          },
           "Rétirer 50"
         ),
         <.button(
-          ^.onClick --> $.modState(state =>
+          // par convention en scala quand une fonction est le dernier argument, on peut remplacer les parenthèses par des accolades
+          // ^.onClick --> $.modState(state =>
+          //  state.copy(
+          //    balance = state.balance + 100
+          //  )
+          ^.onClick --> $.modState { state =>
             state.copy(
-              balance = state.balance + 100
+              balance = state.balance + DepositAmount
             )
-          ),
+          },
           "Déposer 100"
         )
       )
