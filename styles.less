@@ -1,0 +1,25 @@
+// styles.less
+@primary-color: #4a90e2;
+@padding-base: 20px;
+
+.app-container {
+  padding: @padding-base;
+  font-family: Arial, sans-serif;
+
+  h1 {
+    color: @primary-color;
+  }
+
+  button {
+    background-color: @primary-color;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+
+    &:hover {
+      background-color: darken(@primary-color, 10%);
+    }
+  }
+}
