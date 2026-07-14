@@ -9,9 +9,12 @@ object Main {
   // TagMod
   // def div(elements: TagMod*
 
+  // use of render_P, renderStatic/render
+  // If no props then use renderStatic/render; else then use render_P
+
   val ProfileCardComponent = ScalaComponent
     .builder[Unit]("ProfileCard")
-    .render_P(_ =>
+    .renderStatic(
       <.div(
         ^.className := "container",
         <.h2("Nom: Singou"),
