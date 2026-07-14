@@ -31,19 +31,35 @@ object Main {
     )
     .build
 
-  val singou = Profile(name = "Singou", job = "Developpeur Scala", age = 27)
-  val fatou = Profile(name = "Fatou", job = "UX Designer", age = 24)
+  val ProfileListComponent = ScalaComponent
+    .builder[List[Profile]]("ProfileList")
+    .render_P(profiles =>
+      <.div(
+        <.p("------------------------------------------------"),
+        profiles.zipWithIndex.toVdomArray { case (profile, index) =>
+          <.div(
+            ^.key := index,
+            ProfileCardComponent.ctor(profile),
+            <.p("------------------------------------------------")
+          )
+        }
+      )
+    )
+    .build
+
+  val profiles = List(
+    Profile(name = "Singou", job = "Developpeur Scala", age = 27),
+    Profile(name = "Fatou", job = "UX Designer", age = 24),
+    Profile(name = "Moussa", job = "DevOps", 31),
+    Profile(name = "Awa", job = "Product Manager", 20)
+  )
 
   val MainLayout = ScalaComponent
     .builder[Unit]("MainLayout")
     .render(_ =>
       <.div(
         ^.className := "app-container",
-        <.p("------------------------------------------------"),
-        ProfileCardComponent(singou),
-        <.p("------------------------------------------------"),
-        ProfileCardComponent(fatou),
-        <.p("------------------------------------------------")
+        ProfileListComponent.ctor(profiles)
       )
     )
     .build
