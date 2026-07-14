@@ -6,56 +6,12 @@ import japgolly.scalajs.react.vdom.html_<^._
 
 object Main {
 
-// Model
-  case class Profile(
-      id: Int,
-      name: String,
-      job: String,
-      age: Int
-  )
-
-  val ProfileCardComponent = ScalaComponent
-    .builder[Profile]("ProfileCard")
-    .render_P(profile =>
-      <.div(
-        ^.className := "container",
-        <.h2(profile.name),
-        <.p(profile.job),
-        <.small(s"${profile.age} ans")
-      )
-    )
-    .build
-
-  val ProfileListComponent = ScalaComponent
-    .builder[List[Profile]]("ProfileList")
-    .render_P(profiles =>
-      <.div(
-        <.p("------------------------------------------------"),
-        profiles.zipWithIndex.toVdomArray { case (profile, index) =>
-          <.div(
-            // ^.key := index, /// We should avoid using index as key with looping over an array
-            ^.key := profile.id,
-            ProfileCardComponent.ctor(profile),
-            <.p("------------------------------------------------")
-          )
-        }
-      )
-    )
-    .build
-
-  val profiles = List(
-    Profile(id = 1, name = "Singou", job = "Developpeur Scala", age = 27),
-    Profile(id = 2, name = "Fatou", job = "UX Designer", age = 24),
-    Profile(id = 3, name = "Moussa", job = "DevOps", 31),
-    Profile(id = 4, name = "Awa", job = "Product Manager", 20)
-  )
-
   val MainLayout = ScalaComponent
     .builder[Unit]("MainLayout")
     .render(_ =>
       <.div(
         ^.className := "app-container",
-        ProfileListComponent.ctor(profiles)
+        <.h2("Bienvenue dans mon app bancaire")
       )
     )
     .build
