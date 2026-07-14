@@ -1,5 +1,6 @@
 // styles.less
 @primary-color: #4a90e2;
+@secondary-color:#d8295e;
 @padding-base: 20px;
 
 .app-container {
@@ -20,6 +21,20 @@
 
     &:hover {
       background-color: darken(@primary-color, 10%);
+    }
+  }
+
+  .btn-retirer{
+    margin-right: 2px;
+    background-color: @secondary-color;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+
+    &:hover {
+      background-color: darken(@secondary-color, 10%);
     }
   }
 }

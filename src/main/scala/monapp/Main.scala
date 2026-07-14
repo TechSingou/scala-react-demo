@@ -10,12 +10,47 @@ object Main {
       balance: Int
   )
 
+  val BankAccountComponent = ScalaComponent
+    .builder[Unit]("BankAccount")
+    .initialState(
+      AccountState(
+        balance = 1000
+      )
+    )
+    .renderS(($, state) =>
+      <.div(
+        <.h4("Compte Bancaire"),
+        <.p(s"Solde: ${state.balance}"),
+        <.hr(),
+        <.button(
+          ^.className := "btn-retirer",
+          ^.disabled := state.balance < 50,
+          ^.onClick --> $.modState(state =>
+            state.copy(
+              balance = state.balance - 50
+            )
+          ),
+          "Rétirer 50"
+        ),
+        <.button(
+          ^.onClick --> $.modState(state =>
+            state.copy(
+              balance = state.balance + 100
+            )
+          ),
+          "Déposer 100"
+        )
+      )
+    )
+    .build
+
   val MainLayout = ScalaComponent
     .builder[Unit]("MainLayout")
     .render(_ =>
       <.div(
         ^.className := "app-container",
-        <.h2("Bienvenue dans mon app bancaire")
+        <.h2("Bienvenue dans mon app bancaire"),
+        BankAccountComponent()
       )
     )
     .build
