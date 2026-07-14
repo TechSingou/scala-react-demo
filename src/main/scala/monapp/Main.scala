@@ -5,64 +5,12 @@ import japgolly.scalajs.react._
 import japgolly.scalajs.react.vdom.html_<^._
 
 object Main {
-
-  case class AccountState(
-      balance: Int
-  )
-
-  private val DepositAmount = 100
-  private val WithdrawAmount = 50
-
-  val BankAccountComponent = ScalaComponent
-    .builder[Unit]("BankAccount")
-    .initialState(
-      AccountState(
-        balance = 1000
-      )
-    )
-    .renderS(($, state) =>
-      <.div(
-        <.h4("Compte Bancaire"),
-        <.p(s"Solde: ${state.balance}"),
-        <.hr(),
-        <.button(
-          ^.className := "btn-retirer",
-          ^.disabled := state.balance < 50,
-          // par convention en scala quand une fonction est le dernier argument, on peut remplacer les parenthèses par des accolades
-          // ^.onClick --> $.modState(state =>
-          // state.copy(
-          // balance = state.balance - 50
-          ^.onClick --> $.modState { state =>
-            state.copy(
-              balance = state.balance - WithdrawAmount
-            )
-          },
-          "Rétirer 50"
-        ),
-        <.button(
-          // par convention en scala quand une fonction est le dernier argument, on peut remplacer les parenthèses par des accolades
-          // ^.onClick --> $.modState(state =>
-          //  state.copy(
-          //    balance = state.balance + 100
-          //  )
-          ^.onClick --> $.modState { state =>
-            state.copy(
-              balance = state.balance + DepositAmount
-            )
-          },
-          "Déposer 100"
-        )
-      )
-    )
-    .build
-
   val MainLayout = ScalaComponent
     .builder[Unit]("MainLayout")
     .render(_ =>
       <.div(
         ^.className := "app-container",
-        <.h2("Bienvenue dans mon app bancaire"),
-        BankAccountComponent()
+        <.h2("Todo App")
       )
     )
     .build
