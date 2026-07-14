@@ -1103,22 +1103,6 @@ $c_Ljapgolly_scalajs_react_CtorType$Summoner$.prototype.summonN__Ljapgolly_scala
   var p = $m_Ljapgolly_scalajs_react_CtorType$ProfunctorN$();
   return new $c_Ljapgolly_scalajs_react_CtorType$Summoner$$anon$1(f, p);
 });
-$c_Ljapgolly_scalajs_react_CtorType$Summoner$.prototype.summonP__Ljapgolly_scalajs_react_internal_Singleton$Not__Ljapgolly_scalajs_react_CtorType$Summoner = (function(w) {
-  var f = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((rc) => new $c_Ljapgolly_scalajs_react_CtorType$Props(new $c_sjsr_AnonFunction2_$$Lambda$770e9b86e03b055b1d78d82135c9f39ea48d32d7(((p, mm) => {
-    if ((mm === (void 0))) {
-      var p2 = p;
-    } else {
-      var _$5 = ((mm === null) ? null : $n($as_Ljapgolly_scalajs_react_CtorType$Mod(mm)).mod__F1());
-      var p2 = $m_Ljapgolly_scalajs_react_CtorType$Mod$().applyAndCast$extension__F1__sjs_js_Object__sjs_js_Object(_$5, $m_Ljapgolly_scalajs_react_CtorType$Summoner$().japgolly$scalajs$react$CtorType$Summoner$$$prepareForMutation__sjs_js_Object__sjs_js_Object(p));
-    }
-    return $i_react.createElement(rc, p2);
-  })), (void 0))));
-  var p$1 = $m_Ljapgolly_scalajs_react_CtorType$ProfunctorP$();
-  return new $c_Ljapgolly_scalajs_react_CtorType$Summoner$$anon$1(f, p$1);
-});
-$c_Ljapgolly_scalajs_react_CtorType$Summoner$.prototype.japgolly$scalajs$react$CtorType$Summoner$$$prepareForMutation__sjs_js_Object__sjs_js_Object = (function(o) {
-  return ($uZ((o instanceof Object)) ? o : ({}));
-});
 var $d_Ljapgolly_scalajs_react_CtorType$Summoner$ = new $TypeData().initClass($c_Ljapgolly_scalajs_react_CtorType$Summoner$, "japgolly.scalajs.react.CtorType$Summoner$", ({
   Ljapgolly_scalajs_react_CtorType$Summoner$: 1
 }));
@@ -1188,15 +1172,9 @@ var $d_Ljapgolly_scalajs_react_callback_AsyncCallback = new $TypeData().initClas
 }));
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_callback_AsyncCallback$() {
-  this.Ljapgolly_scalajs_react_callback_AsyncCallback$__f_newState = null;
-  this.Ljapgolly_scalajs_react_callback_AsyncCallback$__f_defaultCompleteWith = null;
   $n_Ljapgolly_scalajs_react_callback_AsyncCallback$ = this;
   var f$proxy3 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d((() => new $c_Ljapgolly_scalajs_react_callback_AsyncCallback$State()));
-  this.Ljapgolly_scalajs_react_callback_AsyncCallback$__f_newState = new $c_Ljapgolly_scalajs_react_callback_CallbackTo(($m_Ljapgolly_scalajs_react_util_Trampoline$(), new $c_Ljapgolly_scalajs_react_util_Trampoline$Delay(f$proxy3))).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline;
-  this.Ljapgolly_scalajs_react_callback_AsyncCallback$__f_defaultCompleteWith = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_$4) => {
-    $as_s_util_Try(_$4);
-    return new $c_Ljapgolly_scalajs_react_callback_CallbackTo($m_Ljapgolly_scalajs_react_callback_Callback$package$Callback$().Ljapgolly_scalajs_react_callback_Callback$package$Callback$__f_empty);
-  }));
+  $m_Ljapgolly_scalajs_react_util_Trampoline$();
   this.pure__O__F1((void 0));
 }
 $c_Ljapgolly_scalajs_react_callback_AsyncCallback$.prototype = new $h_O();
@@ -1226,27 +1204,6 @@ $c_Ljapgolly_scalajs_react_callback_AsyncCallback$.prototype.equals$extension__F
   } else {
     return false;
   }
-});
-$c_Ljapgolly_scalajs_react_callback_AsyncCallback$.prototype.toCallback$extension__F1__Ljapgolly_scalajs_react_util_Trampoline = (function(this$) {
-  var CallbackTo_this = $m_Ljapgolly_scalajs_react_callback_AsyncCallback$().Ljapgolly_scalajs_react_callback_AsyncCallback$__f_newState;
-  var f$proxy79 = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_$43) => {
-    var _$43$1 = $as_Ljapgolly_scalajs_react_callback_AsyncCallback$State(_$43);
-    var ev$148 = $n($as_F1($n(this$).apply__O__O(_$43$1))).apply__O__O($m_Ljapgolly_scalajs_react_callback_AsyncCallback$().Ljapgolly_scalajs_react_callback_AsyncCallback$__f_defaultCompleteWith);
-    return new $c_Ljapgolly_scalajs_react_callback_CallbackTo(((ev$148 === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(ev$148)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline));
-  }));
-  var this$3 = $n(CallbackTo_this);
-  var f = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_$15) => {
-    var _$15$1 = $as_Ljapgolly_scalajs_react_callback_AsyncCallback$State(_$15);
-    var ev$149 = f$proxy79.apply__O__O(_$15$1);
-    var ev$63 = ((ev$149 === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(ev$149)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
-    return ev$63;
-  }));
-  return new $c_Ljapgolly_scalajs_react_util_Trampoline$FlatMap(this$3, f);
-});
-$c_Ljapgolly_scalajs_react_callback_AsyncCallback$.prototype.runNow$extension__F1__V = (function(this$) {
-  var CallbackTo_this = this.toCallback$extension__F1__Ljapgolly_scalajs_react_util_Trampoline(this$);
-  var this$2 = $n(CallbackTo_this);
-  $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$2);
 });
 var $d_Ljapgolly_scalajs_react_callback_AsyncCallback$ = new $TypeData().initClass($c_Ljapgolly_scalajs_react_callback_AsyncCallback$, "japgolly.scalajs.react.callback.AsyncCallback$", ({
   Ljapgolly_scalajs_react_callback_AsyncCallback$: 1
@@ -1482,15 +1439,6 @@ $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1$.prototype.e
     return false;
   }
 });
-$c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1$.prototype.initialState$extension__T__F0__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step2 = (function(this$, s) {
-  var fn = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_$2) => {
-    $m_Ljapgolly_scalajs_react_internal_Box$();
-    var value = $n(s).apply__O();
-    var fields = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T2.getArrayOf().constr)([new $c_T2("a", value)]));
-    return $m_sjs_js_special_package$().objectLiteral__sci_Seq__sjs_js_Object(fields);
-  }));
-  return new $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step2(this$, new $c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState(fn));
-});
 var $d_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1$ = new $TypeData().initClass($c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1$, "japgolly.scalajs.react.component.builder.ComponentBuilder$Step1$", ({
   Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1$: 1
 }));
@@ -1622,20 +1570,6 @@ $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3.prototype.re
   }
   return new $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep(this.Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3__f_name, this.Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3__f_initState, this.Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3__f_backendFn, r, lc);
 });
-$c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3.prototype.renderS__F2__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep = (function(r) {
-  return this.renderWith__F1__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((\u03b4) => {
-    var \u03b4$1 = $as_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope(\u03b4);
-    var this$1 = $n(\u03b4$1);
-    return $as_Ljapgolly_scalajs_react_vdom_VdomNode($n(r).apply__O__O__O(\u03b4$1, $f_Ljapgolly_scalajs_react_component_builder_LifecycleF$StateRW__state__O(this$1)));
-  })));
-});
-$c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3.prototype.render_P__F1__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep = (function(r) {
-  return this.renderWith__F1__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((\u03b4) => {
-    var \u03b4$1 = $as_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope(\u03b4);
-    var this$1 = $n(\u03b4$1);
-    return $as_Ljapgolly_scalajs_react_vdom_VdomNode($n(r).apply__O__O($n(this$1.mountedImpure__Ljapgolly_scalajs_react_component_Scala$MountedWithRoot()).props__O()));
-  })));
-});
 function $as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3(obj) {
   return (((obj instanceof $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3) || (obj === null)) ? obj : $throwClassCastException(obj, "japgolly.scalajs.react.component.builder.ComponentBuilder$Step3"));
 }
@@ -1650,15 +1584,11 @@ var $d_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3 = new $T
 }));
 function $ct_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__Ljapgolly_scalajs_react_facade_React$Component__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__($thiz, raw, f, a) {
   $thiz.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_raw = raw;
-  $thiz.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_f = f;
-  $thiz.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_a = a;
   return $thiz;
 }
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base() {
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_f = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_a = null;
 }
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base.prototype = new $h_O();
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base.prototype.constructor = $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base;
@@ -1668,9 +1598,6 @@ function $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base() {
 $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base.prototype = $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base.prototype;
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base.prototype.mountedImpure__Ljapgolly_scalajs_react_component_Scala$MountedWithRoot = (function() {
   return $as_Ljapgolly_scalajs_react_component_Scala$MountedWithRoot(this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_raw.mountedImpure);
-});
-$c_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base.prototype.mountedPure__Ljapgolly_scalajs_react_component_Scala$MountedWithRoot = (function() {
-  return $as_Ljapgolly_scalajs_react_component_Scala$MountedWithRoot($n($n($as_Ljapgolly_scalajs_react_component_Scala$MountedWithRoot(this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_raw.mountedPure)).withEffect__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_component_Generic$MountedWithRoot(this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_f)).withAsyncEffect__Ljapgolly_scalajs_react_util_Effect$Async__Ljapgolly_scalajs_react_component_Generic$MountedWithRoot(this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_a));
 });
 function $as_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base(obj) {
   return (((obj instanceof $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base) || (obj === null)) ? obj : $throwClassCastException(obj, "japgolly.scalajs.react.component.builder.LifecycleF$Base"));
@@ -1795,10 +1722,9 @@ $c_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$.prototype.apply_
   matchResult7$1: {
     var initStateFn;
     var x18 = $n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_initState;
-    if ((x18 instanceof $c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState)) {
+    if (false) {
       var x$1 = $as_Ljapgolly_scalajs_react_component_builder_InitState$InitialState(x18);
-      var this$2 = $n(x$1);
-      var x24 = this$2.Ljapgolly_scalajs_react_component_builder_InitState$InitialState__f_fn;
+      var x24 = $n(x$1)._1__F1();
       var initStateFn = x24;
       break matchResult7$1;
     }
@@ -1818,11 +1744,11 @@ $c_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$.prototype.apply_
   var MyComponent = new $c_sr_ObjectRef(null);
   MyComponent.sr_ObjectRef__f_elem = (function(props) {
     var _this = $p_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$___possibleConstructorReturn__sjs_js_Any__sjs_js_Any__sjs_js_Any($m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$(), this, $n($m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$().Ljapgolly_scalajs_react_component_builder_ViaReactComponent$__f__getPrototypeOf).apply__O__O(MyComponent.sr_ObjectRef__f_elem).call(this, props));
-    var this$9 = new $c_Ljapgolly_scalajs_react_component_Js$$anon$3(_this);
-    _this.mountedImpure = new $c_Ljapgolly_scalajs_react_component_Scala$$anon$1(this$9);
+    var this$8 = new $c_Ljapgolly_scalajs_react_component_Js$$anon$3(_this);
+    _this.mountedImpure = new $c_Ljapgolly_scalajs_react_component_Scala$$anon$1(this$8);
     var $x_1 = $as_Ljapgolly_scalajs_react_component_Scala$MountedWithRoot(_this.mountedImpure);
-    var this$11 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-    _this.mountedPure = $as_Ljapgolly_scalajs_react_component_Scala$MountedWithRoot($n($x_1).withEffect__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_component_Generic$MountedWithRoot(this$11.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync));
+    var this$10 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+    _this.mountedPure = $as_Ljapgolly_scalajs_react_component_Scala$MountedWithRoot($n($x_1).withEffect__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_component_Generic$MountedWithRoot(this$10.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync));
     _this.backend = $n(backendFn).apply__O__O($as_Ljapgolly_scalajs_react_component_Scala$MountedWithRoot(_this.mountedPure));
     _this.state = $n(initStateFn).apply__O__O(props);
     return _this;
@@ -1831,188 +1757,188 @@ $c_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$.prototype.apply_
   var protoProps = $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$ProtoProps$().$lessinit$greater$default$1__sjs_js_Array();
   var staticProps = $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$StaticProps$().$lessinit$greater$default$1__sjs_js_Array();
   $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$ProtoProps$().add0$extension__sjs_js_Array__T__F1__V(protoProps, "render", new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_this$1) => {
+    var this$11 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+    var $x_2 = this$11.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
     var this$12 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-    var $x_2 = this$12.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
-    var this$13 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-    return $n($as_Ljapgolly_scalajs_react_vdom_VdomNode($n(renderFn).apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope(_this$1, $x_2, this$13.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async)))).rawNode__O();
+    return $n($as_Ljapgolly_scalajs_react_vdom_VdomNode($n(renderFn).apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope(_this$1, $x_2, this$12.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async)))).rawNode__O();
   })));
-  var this$14 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_componentDidCatch);
-  if ((!this$14.isEmpty__Z())) {
-    var x0 = this$14.get__O();
+  var this$13 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_componentDidCatch);
+  if ((!this$13.isEmpty__Z())) {
+    var x0 = this$13.get__O();
     var f = $as_F1(x0);
     $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$ProtoProps$().add2$extension__sjs_js_Array__T__F3__V(protoProps, "componentDidCatch", new $c_sjsr_AnonFunction3_$$Lambda$73f37e31ba038fe839c174212837da323f140c96(((_this$2, e, i) => {
-      var this$15 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      $n(this$15.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
+      var this$14 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      $n(this$14.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
       var $x_4 = $n(f);
+      var this$16 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      var $x_3 = this$16.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
       var this$17 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var $x_3 = this$17.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
-      var this$18 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var ev$15 = $x_4.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch(_this$2, e, i, $x_3, this$18.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
+      var ev$15 = $x_4.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch(_this$2, e, i, $x_3, this$17.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
       var CallbackTo_this = ((ev$15 === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(ev$15)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
-      var this$20 = $n(CallbackTo_this);
-      $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$20);
+      var this$19 = $n(CallbackTo_this);
+      $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$19);
     })));
   }
-  var this$21 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_componentDidMount);
-  if ((!this$21.isEmpty__Z())) {
-    var x0$1 = this$21.get__O();
+  var this$20 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_componentDidMount);
+  if ((!this$20.isEmpty__Z())) {
+    var x0$1 = this$20.get__O();
     var f$1 = $as_F1(x0$1);
     $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$ProtoProps$().add0$extension__sjs_js_Array__T__F1__V(protoProps, "componentDidMount", new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_this$3) => {
-      var this$22 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      $n(this$22.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
+      var this$21 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      $n(this$21.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
       var $x_6 = $n(f$1);
+      var this$23 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      var $x_5 = this$23.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
       var this$24 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var $x_5 = this$24.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
-      var this$25 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var ev$15$1 = $x_6.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount(_this$3, $x_5, this$25.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
+      var ev$15$1 = $x_6.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount(_this$3, $x_5, this$24.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
       var CallbackTo_this$1 = ((ev$15$1 === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(ev$15$1)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
-      var this$27 = $n(CallbackTo_this$1);
-      $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$27);
+      var this$26 = $n(CallbackTo_this$1);
+      $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$26);
     })));
   }
-  var this$28 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_componentDidUpdate);
-  if ((!this$28.isEmpty__Z())) {
-    var x0$2 = this$28.get__O();
+  var this$27 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_componentDidUpdate);
+  if ((!this$27.isEmpty__Z())) {
+    var x0$2 = this$27.get__O();
     var f$2 = $as_F1(x0$2);
     $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$ProtoProps$().add3$extension__sjs_js_Array__T__F4__V(protoProps, "componentDidUpdate", new $c_sjsr_AnonFunction4_$$Lambda$120c664e6fb20e1c3552e9e8baf775b7682c102c(((_this$4, p, s, ss) => {
-      var this$29 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      $n(this$29.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
+      var this$28 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      $n(this$28.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
       var $x_10 = $n(f$2);
       var $x_9 = p.a;
       var $x_8 = s.a;
+      var this$30 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      var $x_7 = this$30.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
       var this$31 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var $x_7 = this$31.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
-      var this$32 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var ev$15$2 = $x_10.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate(_this$4, $x_9, $x_8, ss, $x_7, this$32.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
+      var ev$15$2 = $x_10.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate(_this$4, $x_9, $x_8, ss, $x_7, this$31.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
       var CallbackTo_this$2 = ((ev$15$2 === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(ev$15$2)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
-      var this$34 = $n(CallbackTo_this$2);
-      $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$34);
+      var this$33 = $n(CallbackTo_this$2);
+      $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$33);
     })));
   }
-  var this$35 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_componentWillMount);
-  if ((!this$35.isEmpty__Z())) {
-    var x0$3 = this$35.get__O();
+  var this$34 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_componentWillMount);
+  if ((!this$34.isEmpty__Z())) {
+    var x0$3 = this$34.get__O();
     var f$3 = $as_F1(x0$3);
     $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$ProtoProps$().add0$extension__sjs_js_Array__T__F1__V(protoProps, "componentWillMount", new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_this$5) => {
-      var this$36 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      $n(this$36.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
+      var this$35 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      $n(this$35.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
       var $x_12 = $n(f$3);
+      var this$37 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      var $x_11 = this$37.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
       var this$38 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var $x_11 = this$38.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
-      var this$39 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var ev$15$3 = $x_12.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillMount(_this$5, $x_11, this$39.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
+      var ev$15$3 = $x_12.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillMount(_this$5, $x_11, this$38.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
       var CallbackTo_this$3 = ((ev$15$3 === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(ev$15$3)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
-      var this$41 = $n(CallbackTo_this$3);
-      $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$41);
+      var this$40 = $n(CallbackTo_this$3);
+      $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$40);
     })));
   }
-  var this$42 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_componentWillReceiveProps);
-  if ((!this$42.isEmpty__Z())) {
-    var x0$4 = this$42.get__O();
+  var this$41 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_componentWillReceiveProps);
+  if ((!this$41.isEmpty__Z())) {
+    var x0$4 = this$41.get__O();
     var f$4 = $as_F1(x0$4);
     $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$ProtoProps$().add1$extension__sjs_js_Array__T__F2__V(protoProps, "componentWillReceiveProps", new $c_sjsr_AnonFunction2_$$Lambda$770e9b86e03b055b1d78d82135c9f39ea48d32d7(((_this$6, p$1) => {
-      var this$43 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      $n(this$43.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
+      var this$42 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      $n(this$42.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
       var $x_15 = $n(f$4);
       var $x_14 = p$1.a;
+      var this$44 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      var $x_13 = this$44.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
       var this$45 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var $x_13 = this$45.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
-      var this$46 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var ev$15$4 = $x_15.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps(_this$6, $x_14, $x_13, this$46.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
+      var ev$15$4 = $x_15.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps(_this$6, $x_14, $x_13, this$45.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
       var CallbackTo_this$4 = ((ev$15$4 === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(ev$15$4)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
-      var this$48 = $n(CallbackTo_this$4);
-      $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$48);
+      var this$47 = $n(CallbackTo_this$4);
+      $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$47);
     })));
   }
-  var this$49 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_componentWillUnmount);
-  if ((!this$49.isEmpty__Z())) {
-    var x0$5 = this$49.get__O();
+  var this$48 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_componentWillUnmount);
+  if ((!this$48.isEmpty__Z())) {
+    var x0$5 = this$48.get__O();
     var f$5 = $as_F1(x0$5);
     $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$ProtoProps$().add0$extension__sjs_js_Array__T__F1__V(protoProps, "componentWillUnmount", new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_this$7) => {
-      var this$50 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      $n(this$50.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
+      var this$49 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      $n(this$49.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
       var $x_17 = $n(f$5);
+      var this$51 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      var $x_16 = this$51.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
       var this$52 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var $x_16 = this$52.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
-      var this$53 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var ev$15$5 = $x_17.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillUnmount(_this$7, $x_16, this$53.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
+      var ev$15$5 = $x_17.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillUnmount(_this$7, $x_16, this$52.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
       var CallbackTo_this$5 = ((ev$15$5 === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(ev$15$5)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
-      var this$55 = $n(CallbackTo_this$5);
-      $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$55);
+      var this$54 = $n(CallbackTo_this$5);
+      $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$54);
     })));
   }
-  var this$56 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_componentWillUpdate);
-  if ((!this$56.isEmpty__Z())) {
-    var x0$6 = this$56.get__O();
+  var this$55 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_componentWillUpdate);
+  if ((!this$55.isEmpty__Z())) {
+    var x0$6 = this$55.get__O();
     var f$6 = $as_F1(x0$6);
     $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$ProtoProps$().add2$extension__sjs_js_Array__T__F3__V(protoProps, "componentWillUpdate", new $c_sjsr_AnonFunction3_$$Lambda$73f37e31ba038fe839c174212837da323f140c96(((_this$8, p$2, s$1) => {
-      var this$57 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      $n(this$57.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
+      var this$56 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      $n(this$56.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
       var $x_21 = $n(f$6);
       var $x_20 = p$2.a;
       var $x_19 = s$1.a;
+      var this$58 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      var $x_18 = this$58.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
       var this$59 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var $x_18 = this$59.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
-      var this$60 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var ev$15$6 = $x_21.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillUpdate(_this$8, $x_20, $x_19, $x_18, this$60.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
+      var ev$15$6 = $x_21.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillUpdate(_this$8, $x_20, $x_19, $x_18, this$59.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
       var CallbackTo_this$6 = ((ev$15$6 === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(ev$15$6)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
-      var this$62 = $n(CallbackTo_this$6);
-      $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$62);
+      var this$61 = $n(CallbackTo_this$6);
+      $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$61);
     })));
   }
-  var this$63 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_getDerivedStateFromError);
-  if ((!this$63.isEmpty__Z())) {
-    var x0$7 = this$63.get__O();
+  var this$62 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_getDerivedStateFromError);
+  if ((!this$62.isEmpty__Z())) {
+    var x0$7 = this$62.get__O();
     var f$7 = $as_F1(x0$7);
     $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$StaticProps$().add1$extension__sjs_js_Array__T__F1__V(staticProps, "getDerivedStateFromError", new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((e$1) => $p_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$__boxStateOrNull__s_Option__Ljapgolly_scalajs_react_internal_Box($m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$(), $as_s_Option($n(f$7).apply__O__O(e$1))))));
   }
-  var this$64 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_getDerivedStateFromProps);
-  if ((!this$64.isEmpty__Z())) {
-    var x0$8 = this$64.get__O();
+  var this$63 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_getDerivedStateFromProps);
+  if ((!this$63.isEmpty__Z())) {
+    var x0$8 = this$63.get__O();
     var f$8 = $as_F2(x0$8);
     $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$StaticProps$().add2$extension__sjs_js_Array__T__F2__V(staticProps, "getDerivedStateFromProps", new $c_sjsr_AnonFunction2_$$Lambda$770e9b86e03b055b1d78d82135c9f39ea48d32d7(((p$3, s$2) => $p_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$__boxStateOrNull__s_Option__Ljapgolly_scalajs_react_internal_Box($m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$(), $as_s_Option($n(f$8).apply__O__O__O(p$3.a, s$2.a))))));
   }
-  var this$65 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_getSnapshotBeforeUpdate);
-  if ((!this$65.isEmpty__Z())) {
-    var x0$9 = this$65.get__O();
+  var this$64 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_getSnapshotBeforeUpdate);
+  if ((!this$64.isEmpty__Z())) {
+    var x0$9 = this$64.get__O();
     var f$9 = $as_F1(x0$9);
     $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$ProtoProps$().add2$extension__sjs_js_Array__T__F3__V(protoProps, "getSnapshotBeforeUpdate", new $c_sjsr_AnonFunction3_$$Lambda$73f37e31ba038fe839c174212837da323f140c96(((_this$9, p$4, s$3) => {
-      var this$66 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      $n(this$66.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
+      var this$65 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      $n(this$65.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
       var $x_25 = $n(f$9);
       var $x_24 = p$4.a;
       var $x_23 = s$3.a;
+      var this$67 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      var $x_22 = this$67.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
       var this$68 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var $x_22 = this$68.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
-      var this$69 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var ev$15$7 = $x_25.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$GetSnapshotBeforeUpdate(_this$9, $x_24, $x_23, $x_22, this$69.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
+      var ev$15$7 = $x_25.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$GetSnapshotBeforeUpdate(_this$9, $x_24, $x_23, $x_22, this$68.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
       var CallbackTo_this$7 = ((ev$15$7 === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(ev$15$7)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
-      var this$71 = $n(CallbackTo_this$7);
-      return $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$71);
+      var this$70 = $n(CallbackTo_this$7);
+      return $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$70);
     })));
   }
-  var this$72 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_shouldComponentUpdate);
-  if ((!this$72.isEmpty__Z())) {
-    var x0$10 = this$72.get__O();
+  var this$71 = $n($n($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_lifecycle).Ljapgolly_scalajs_react_component_builder_LifecycleF__f_shouldComponentUpdate);
+  if ((!this$71.isEmpty__Z())) {
+    var x0$10 = this$71.get__O();
     var f$10 = $as_F1(x0$10);
     $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$ProtoProps$().add2$extension__sjs_js_Array__T__F3__V(protoProps, "shouldComponentUpdate", new $c_sjsr_AnonFunction3_$$Lambda$73f37e31ba038fe839c174212837da323f140c96(((_this$10, p$5, s$4) => {
-      var this$73 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      $n(this$73.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
+      var this$72 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      $n(this$72.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
       var $x_29 = $n(f$10);
       var $x_28 = p$5.a;
       var $x_27 = s$4.a;
+      var this$74 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
+      var $x_26 = this$74.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
       var this$75 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var $x_26 = this$75.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
-      var this$76 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-      var ev$15$8 = $x_29.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ShouldComponentUpdate(_this$10, $x_28, $x_27, $x_26, this$76.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
+      var ev$15$8 = $x_29.apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ShouldComponentUpdate(_this$10, $x_28, $x_27, $x_26, this$75.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Async));
       var CallbackTo_this$8 = ((ev$15$8 === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(ev$15$8)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
-      var this$78 = $n(CallbackTo_this$8);
-      return $uZ($m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$78));
+      var this$77 = $n(CallbackTo_this$8);
+      return $uZ($m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$77));
     })));
   }
-  var this$79 = $n($m_s_Option$().apply__O__s_Option($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_name));
-  if ((!this$79.isEmpty__Z())) {
-    var x0$11 = this$79.get__O();
+  var this$78 = $n($m_s_Option$().apply__O__s_Option($n(builder).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep__f_name));
+  if ((!this$78.isEmpty__Z())) {
+    var x0$11 = this$78.get__O();
     var n = $as_T(x0$11);
     $m_Ljapgolly_scalajs_react_component_builder_ViaReactComponent$StaticProps$().add$extension__sjs_js_Array__T__sjs_js_Any__V(staticProps, "displayName", n);
   }
@@ -2124,12 +2050,7 @@ function $m_Ljapgolly_scalajs_react_internal_Box$() {
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_internal_Lens(get, set) {
   this.Ljapgolly_scalajs_react_internal_Lens__f_get = null;
-  this.Ljapgolly_scalajs_react_internal_Lens__f_mod = null;
   this.Ljapgolly_scalajs_react_internal_Lens__f_get = get;
-  this.Ljapgolly_scalajs_react_internal_Lens__f_mod = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((f) => {
-    var f$1 = $as_F1(f);
-    return new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((a) => $n($as_F1($n(set).apply__O__O($n(f$1).apply__O__O($n(get).apply__O__O(a))))).apply__O__O(a)));
-  }));
 }
 $c_Ljapgolly_scalajs_react_internal_Lens.prototype = new $h_O();
 $c_Ljapgolly_scalajs_react_internal_Lens.prototype.constructor = $c_Ljapgolly_scalajs_react_internal_Lens;
@@ -2269,7 +2190,7 @@ $c_Ljapgolly_scalajs_react_util_Trampoline$.prototype.run__Ljapgolly_scalajs_rea
   var stack = [];
   while (true) {
     var x1 = next;
-    if ((x1 instanceof $c_Ljapgolly_scalajs_react_util_Trampoline$FlatMap)) {
+    if (false) {
       var t = $as_Ljapgolly_scalajs_react_util_Trampoline$FlatMap(x1);
       stack.push($n(t).Ljapgolly_scalajs_react_util_Trampoline$FlatMap__f_f);
       next = $n(t).Ljapgolly_scalajs_react_util_Trampoline$FlatMap__f_from;
@@ -2442,11 +2363,10 @@ function $h_Ljapgolly_scalajs_react_vdom_Exports() {
 $h_Ljapgolly_scalajs_react_vdom_Exports.prototype = $c_Ljapgolly_scalajs_react_vdom_Exports.prototype;
 function $f_Ljapgolly_scalajs_react_vdom_HtmlAttrs__$init$__V($thiz) {
   $m_Ljapgolly_scalajs_react_vdom_PackageBase$();
-  $thiz.Ljapgolly_scalajs_react_vdom_HtmlAttrAndStyles$__f_onClick = new $c_Ljapgolly_scalajs_react_vdom_Attr$Event("onClick");
 }
 function $f_Ljapgolly_scalajs_react_vdom_TagLite__apply__T__sci_Seq__Ljapgolly_scalajs_react_vdom_TagOf($thiz, self, xs) {
   var this$1 = $m_sci_Nil$();
-  return $ct_Ljapgolly_scalajs_react_vdom_TagOf__T__sci_List__(new $c_Ljapgolly_scalajs_react_vdom_TagOf(), self, new $c_sci_$colon$colon(xs, this$1));
+  return new $c_Ljapgolly_scalajs_react_vdom_TagOf(self, new $c_sci_$colon$colon(xs, this$1));
 }
 function $is_Ljapgolly_scalajs_react_vdom_TagMod(obj) {
   return (!(!((obj && obj.$classData) && obj.$classData.ancestors.Ljapgolly_scalajs_react_vdom_TagMod)));
@@ -4339,141 +4259,26 @@ function $s_Lmonapp_Main__main__AT__V(args) {
 }
 /** @constructor */
 function $c_Lmonapp_Main$() {
-  this.Lmonapp_Main$__f_ProfileCardComponent = null;
-  this.Lmonapp_Main$__f_TitleComponent = null;
-  this.Lmonapp_Main$__f_HelloComponent = null;
-  this.Lmonapp_Main$__f_CounterComponent = null;
   this.Lmonapp_Main$__f_MainLayout = null;
   $n_Lmonapp_Main$ = this;
-  this.Lmonapp_Main$__f_ProfileCardComponent = $n($n($as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3(new $c_Lmonapp_Main$$anon$2().apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1("ProfileCard")))).render_P__F1__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_$1) => {
-    $as_jl_Void(_$1);
-    var this$22 = $m_Ljapgolly_scalajs_react_vdom_HtmlTagOf$();
+  var this$11 = $n($as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3(new $c_Lmonapp_Main$$anon$2().apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1("MainLayout"))));
+  var r = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_$1) => {
+    $as_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope(_$1);
+    var this$10 = $m_Ljapgolly_scalajs_react_vdom_HtmlTagOf$();
     $n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$less);
     $n($m_Ljapgolly_scalajs_react_vdom_Exports$().Ljapgolly_scalajs_react_vdom_Exports__f_HtmlTagOf);
-    var self$3 = "div";
-    var $x_4 = $m_sr_ScalaRunTime$();
-    var $x_3 = ($n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$up), $m_Ljapgolly_scalajs_react_vdom_Attr$ClassName$()).$colon$eq__O__F2__Ljapgolly_scalajs_react_vdom_TagMod("container", $m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_PackageBase__f_vdomAttrVtString);
+    var self$1 = "div";
+    var $x_2 = $m_sr_ScalaRunTime$();
+    var $x_1 = ($n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$up), $m_Ljapgolly_scalajs_react_vdom_Attr$ClassName$()).$colon$eq__O__F2__Ljapgolly_scalajs_react_vdom_TagMod("app-container", $m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_PackageBase__f_vdomAttrVtString);
     var this$9 = $m_Ljapgolly_scalajs_react_vdom_HtmlTagOf$();
     $n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$less);
     $n($m_Ljapgolly_scalajs_react_vdom_Exports$().Ljapgolly_scalajs_react_vdom_Exports__f_HtmlTagOf);
     var self = "h2";
-    var xs = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_Ljapgolly_scalajs_react_vdom_TagMod.getArrayOf().constr)([($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$(), $m_Ljapgolly_scalajs_react_vdom_VdomNode$(), new $c_Ljapgolly_scalajs_react_vdom_VdomNode$$anon$1("Nom: Singou"))]));
-    var $x_2 = $f_Ljapgolly_scalajs_react_vdom_TagLite__apply__T__sci_Seq__Ljapgolly_scalajs_react_vdom_TagOf(this$9, self, xs);
-    var this$14 = $m_Ljapgolly_scalajs_react_vdom_HtmlTagOf$();
-    $n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$less);
-    $n($m_Ljapgolly_scalajs_react_vdom_Exports$().Ljapgolly_scalajs_react_vdom_Exports__f_HtmlTagOf);
-    var self$1 = "p";
-    var xs$1 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_Ljapgolly_scalajs_react_vdom_TagMod.getArrayOf().constr)([($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$(), $m_Ljapgolly_scalajs_react_vdom_VdomNode$(), new $c_Ljapgolly_scalajs_react_vdom_VdomNode$$anon$1("M\u00e9tier: Developpeur Scala"))]));
-    var $x_1 = $f_Ljapgolly_scalajs_react_vdom_TagLite__apply__T__sci_Seq__Ljapgolly_scalajs_react_vdom_TagOf(this$14, self$1, xs$1);
-    var this$21 = $m_Ljapgolly_scalajs_react_vdom_HtmlTagOf$();
-    $n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$less);
-    $n($m_Ljapgolly_scalajs_react_vdom_Exports$().Ljapgolly_scalajs_react_vdom_Exports__f_HtmlTagOf);
-    var self$2 = "button";
-    var xs$2 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_Ljapgolly_scalajs_react_vdom_TagMod.getArrayOf().constr)([$n($n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$up).Ljapgolly_scalajs_react_vdom_HtmlAttrAndStyles$__f_onClick).$minus$minus$greater__F0__F1__Ljapgolly_scalajs_react_vdom_TagMod(new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d((() => {
-      var optionalParams$proxy1 = $m_sr_ScalaRunTime$().genericWrapArray__O__sci_ArraySeq(new $ac_O([]));
-      var f$proxy3 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d((() => {
-        console.log("Merci !", ...$m_sjsr_Compat$().toJSVarArgsImpl__sci_Seq__sjs_js_Array(optionalParams$proxy1));
-      }));
-      return new $c_Ljapgolly_scalajs_react_callback_CallbackTo(new $c_Ljapgolly_scalajs_react_callback_CallbackTo(($m_Ljapgolly_scalajs_react_util_Trampoline$(), new $c_Ljapgolly_scalajs_react_util_Trampoline$Delay(f$proxy3))).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
-    })), $m_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$().Ljapgolly_scalajs_react_vdom_Attr$EventCallback$__f_defaultSync), ($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$(), $m_Ljapgolly_scalajs_react_vdom_VdomNode$(), new $c_Ljapgolly_scalajs_react_vdom_VdomNode$$anon$1("Suivre"))]));
-    var xs$3 = $x_4.wrapRefArray__AO__sci_ArraySeq(new ($d_Ljapgolly_scalajs_react_vdom_TagMod.getArrayOf().constr)([$x_3, $x_2, $x_1, $f_Ljapgolly_scalajs_react_vdom_TagLite__apply__T__sci_Seq__Ljapgolly_scalajs_react_vdom_TagOf(this$21, self$2, xs$2)]));
-    return $f_Ljapgolly_scalajs_react_vdom_TagLite__apply__T__sci_Seq__Ljapgolly_scalajs_react_vdom_TagOf(this$22, self$3, xs$3);
-  })))).build__Ljapgolly_scalajs_react_CtorType$Summoner__Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$ComponentWithRoot($m_Ljapgolly_scalajs_react_CtorType$Summoner$().summonN__Ljapgolly_scalajs_react_internal_Singleton__Ljapgolly_scalajs_react_CtorType$Summoner($m_Ljapgolly_scalajs_react_internal_Singleton$().Ljapgolly_scalajs_react_internal_Singleton$__f_BoxUnit));
-  this.Lmonapp_Main$__f_TitleComponent = $n($n($as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3(new $c_Lmonapp_Main$$anon$4().apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1("Title")))).render_P__F1__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((titleText) => {
-    var titleText$1 = $as_T(titleText);
-    var this$27 = $m_Ljapgolly_scalajs_react_vdom_HtmlTagOf$();
-    $n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$less);
-    $n($m_Ljapgolly_scalajs_react_vdom_Exports$().Ljapgolly_scalajs_react_vdom_Exports__f_HtmlTagOf);
-    var self$4 = "h1";
-    var xs$4 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_Ljapgolly_scalajs_react_vdom_TagMod.getArrayOf().constr)([($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$(), $m_Ljapgolly_scalajs_react_vdom_VdomNode$(), new $c_Ljapgolly_scalajs_react_vdom_VdomNode$$anon$1(titleText$1))]));
-    return $f_Ljapgolly_scalajs_react_vdom_TagLite__apply__T__sci_Seq__Ljapgolly_scalajs_react_vdom_TagOf(this$27, self$4, xs$4);
-  })))).build__Ljapgolly_scalajs_react_CtorType$Summoner__Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$ComponentWithRoot($m_Ljapgolly_scalajs_react_CtorType$Summoner$().summonP__Ljapgolly_scalajs_react_internal_Singleton$Not__Ljapgolly_scalajs_react_CtorType$Summoner(null));
-  this.Lmonapp_Main$__f_HelloComponent = $n($n($as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3(new $c_Lmonapp_Main$$anon$6().apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1("HelloMessage")))).render_P__F1__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((name) => {
-    var name$1 = $as_T(name);
-    var this$32 = $m_Ljapgolly_scalajs_react_vdom_HtmlTagOf$();
-    $n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$less);
-    $n($m_Ljapgolly_scalajs_react_vdom_Exports$().Ljapgolly_scalajs_react_vdom_Exports__f_HtmlTagOf);
-    var self$5 = "div";
-    var $x_5 = $m_sr_ScalaRunTime$();
-    $m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$();
-    var v = (("Bonjour, " + name$1) + " depuis Scala.js et Vite !");
-    $m_Ljapgolly_scalajs_react_vdom_VdomNode$();
-    var xs$5 = $x_5.wrapRefArray__AO__sci_ArraySeq(new ($d_Ljapgolly_scalajs_react_vdom_TagMod.getArrayOf().constr)([new $c_Ljapgolly_scalajs_react_vdom_VdomNode$$anon$1(v)]));
-    return $f_Ljapgolly_scalajs_react_vdom_TagLite__apply__T__sci_Seq__Ljapgolly_scalajs_react_vdom_TagOf(this$32, self$5, xs$5);
-  })))).build__Ljapgolly_scalajs_react_CtorType$Summoner__Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$ComponentWithRoot($m_Ljapgolly_scalajs_react_CtorType$Summoner$().summonP__Ljapgolly_scalajs_react_internal_Singleton$Not__Ljapgolly_scalajs_react_CtorType$Summoner(null));
-  var x = $m_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1$().initialState$extension__T__F0__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step2("Counter", new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d((() => 0)));
-  $m_Lmonapp_Main$();
-  this.Lmonapp_Main$__f_CounterComponent = $n($n($n(x).noBackend__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3()).renderS__F2__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep(new $c_sjsr_AnonFunction2_$$Lambda$770e9b86e03b055b1d78d82135c9f39ea48d32d7(((\u03b4, state) => {
-    var \u03b4$1 = $as_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope(\u03b4);
-    var state$1 = $uI(state);
-    var this$48 = $m_Ljapgolly_scalajs_react_vdom_HtmlTagOf$();
-    $n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$less);
-    $n($m_Ljapgolly_scalajs_react_vdom_Exports$().Ljapgolly_scalajs_react_vdom_Exports__f_HtmlTagOf);
-    var self$8 = "div";
-    var $x_8 = $m_sr_ScalaRunTime$();
-    var this$41 = $m_Ljapgolly_scalajs_react_vdom_HtmlTagOf$();
-    $n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$less);
-    $n($m_Ljapgolly_scalajs_react_vdom_Exports$().Ljapgolly_scalajs_react_vdom_Exports__f_HtmlTagOf);
-    var self$6 = "p";
-    var $x_6 = $m_sr_ScalaRunTime$();
-    $m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$();
-    var v$1 = ("Compteur actuel : " + state$1);
-    $m_Ljapgolly_scalajs_react_vdom_VdomNode$();
-    var xs$6 = $x_6.wrapRefArray__AO__sci_ArraySeq(new ($d_Ljapgolly_scalajs_react_vdom_TagMod.getArrayOf().constr)([new $c_Ljapgolly_scalajs_react_vdom_VdomNode$$anon$1(v$1)]));
-    var $x_7 = $f_Ljapgolly_scalajs_react_vdom_TagLite__apply__T__sci_Seq__Ljapgolly_scalajs_react_vdom_TagOf(this$41, self$6, xs$6);
-    var this$47 = $m_Ljapgolly_scalajs_react_vdom_HtmlTagOf$();
-    $n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$less);
-    $n($m_Ljapgolly_scalajs_react_vdom_Exports$().Ljapgolly_scalajs_react_vdom_Exports__f_HtmlTagOf);
-    var self$7 = "button";
-    var xs$7 = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_Ljapgolly_scalajs_react_vdom_TagMod.getArrayOf().constr)([$n($n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$up).Ljapgolly_scalajs_react_vdom_HtmlAttrAndStyles$__f_onClick).$minus$minus$greater__F0__F1__Ljapgolly_scalajs_react_vdom_TagMod(new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d((() => {
-      var this$44 = $n(\u03b4$1);
-      var mod = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_$2) => {
-        var _$2$1 = $uI(_$2);
-        return ((1 + _$2$1) | 0);
-      }));
-      var ev$1 = $f_Ljapgolly_scalajs_react_StateAccess$ModState__modState__F1__O(this$44, mod);
-      return new $c_Ljapgolly_scalajs_react_callback_CallbackTo(((ev$1 === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(ev$1)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline));
-    })), $m_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$().Ljapgolly_scalajs_react_vdom_Attr$EventCallback$__f_defaultSync), ($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$(), $m_Ljapgolly_scalajs_react_vdom_VdomNode$(), new $c_Ljapgolly_scalajs_react_vdom_VdomNode$$anon$1("Incr\u00e9menter"))]));
-    var xs$8 = $x_8.wrapRefArray__AO__sci_ArraySeq(new ($d_Ljapgolly_scalajs_react_vdom_TagMod.getArrayOf().constr)([$x_7, $f_Ljapgolly_scalajs_react_vdom_TagLite__apply__T__sci_Seq__Ljapgolly_scalajs_react_vdom_TagOf(this$47, self$7, xs$7)]));
-    return $f_Ljapgolly_scalajs_react_vdom_TagLite__apply__T__sci_Seq__Ljapgolly_scalajs_react_vdom_TagOf(this$48, self$8, xs$8);
-  })))).build__Ljapgolly_scalajs_react_CtorType$Summoner__Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$ComponentWithRoot($m_Ljapgolly_scalajs_react_CtorType$Summoner$().summonN__Ljapgolly_scalajs_react_internal_Singleton__Ljapgolly_scalajs_react_CtorType$Summoner($m_Ljapgolly_scalajs_react_internal_Singleton$().Ljapgolly_scalajs_react_internal_Singleton$__f_BoxUnit));
-  var this$74 = $n($as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3(new $c_Lmonapp_Main$$anon$9().apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1("MainLayout"))));
-  var r = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((_$3) => {
-    $as_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope(_$3);
-    var this$73 = $m_Ljapgolly_scalajs_react_vdom_HtmlTagOf$();
-    $n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$less);
-    $n($m_Ljapgolly_scalajs_react_vdom_Exports$().Ljapgolly_scalajs_react_vdom_Exports__f_HtmlTagOf);
-    var self$9 = "div";
-    var $x_14 = $m_sr_ScalaRunTime$();
-    var $x_13 = ($n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$up), $m_Ljapgolly_scalajs_react_vdom_Attr$ClassName$()).$colon$eq__O__F2__Ljapgolly_scalajs_react_vdom_TagMod("app-container", $m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_PackageBase__f_vdomAttrVtString);
-    var c = this.Lmonapp_Main$__f_TitleComponent;
-    var this$53 = $n($as_Ljapgolly_scalajs_react_CtorType$Props($n(c).ctor__Ljapgolly_scalajs_react_CtorType()));
-    var u = $as_Ljapgolly_scalajs_react_component_Generic$UnmountedRaw($n(this$53.Ljapgolly_scalajs_react_CtorType$Props__f_construct).apply__O__O__O("Ma Super Application", this$53.Ljapgolly_scalajs_react_CtorType$Props__f_mods));
-    var this$55 = $n(u);
-    var n = this$55.raw__Ljapgolly_scalajs_react_facade_React$ComponentElement();
-    var $x_12 = new $c_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1(n);
-    var c$1 = this.Lmonapp_Main$__f_HelloComponent;
-    var this$58 = $n($as_Ljapgolly_scalajs_react_CtorType$Props($n(c$1).ctor__Ljapgolly_scalajs_react_CtorType()));
-    var u$1 = $as_Ljapgolly_scalajs_react_component_Generic$UnmountedRaw($n(this$58.Ljapgolly_scalajs_react_CtorType$Props__f_construct).apply__O__O__O("D\u00e9veloppeur", this$58.Ljapgolly_scalajs_react_CtorType$Props__f_mods));
-    var this$60 = $n(u$1);
-    var n$1 = this$60.raw__Ljapgolly_scalajs_react_facade_React$ComponentElement();
-    var $x_11 = new $c_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1(n$1);
-    $n($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$().Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$__f_$less);
-    var t = "hr";
-    var $x_10 = $ct_Ljapgolly_scalajs_react_vdom_TagOf__T__(new $c_Ljapgolly_scalajs_react_vdom_TagOf(), t);
-    var c$2 = this.Lmonapp_Main$__f_CounterComponent;
-    var u$2 = $as_Ljapgolly_scalajs_react_component_Generic$UnmountedRaw($n($as_Ljapgolly_scalajs_react_CtorType$Nullary($n(c$2).ctor__Ljapgolly_scalajs_react_CtorType())).apply__O());
-    var this$67 = $n(u$2);
-    var n$2 = this$67.raw__Ljapgolly_scalajs_react_facade_React$ComponentElement();
-    var $x_9 = new $c_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1(n$2);
-    var c$3 = this.Lmonapp_Main$__f_ProfileCardComponent;
-    var u$3 = $as_Ljapgolly_scalajs_react_component_Generic$UnmountedRaw($n($as_Ljapgolly_scalajs_react_CtorType$Nullary($n(c$3).ctor__Ljapgolly_scalajs_react_CtorType())).apply__O());
-    var this$71 = $n(u$3);
-    var n$3 = this$71.raw__Ljapgolly_scalajs_react_facade_React$ComponentElement();
-    var xs$9 = $x_14.wrapRefArray__AO__sci_ArraySeq(new ($d_Ljapgolly_scalajs_react_vdom_TagMod.getArrayOf().constr)([$x_13, $x_12, $x_11, $x_10, $x_9, new $c_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1(n$3)]));
-    return $f_Ljapgolly_scalajs_react_vdom_TagLite__apply__T__sci_Seq__Ljapgolly_scalajs_react_vdom_TagOf(this$73, self$9, xs$9);
+    var xs = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_Ljapgolly_scalajs_react_vdom_TagMod.getArrayOf().constr)([($m_Ljapgolly_scalajs_react_vdom_html\uff3f$less$up$(), $m_Ljapgolly_scalajs_react_vdom_VdomNode$(), new $c_Ljapgolly_scalajs_react_vdom_VdomNode$$anon$1("Bienvenue dans mon app bancaire"))]));
+    var xs$1 = $x_2.wrapRefArray__AO__sci_ArraySeq(new ($d_Ljapgolly_scalajs_react_vdom_TagMod.getArrayOf().constr)([$x_1, $f_Ljapgolly_scalajs_react_vdom_TagLite__apply__T__sci_Seq__Ljapgolly_scalajs_react_vdom_TagOf(this$9, self, xs)]));
+    return $f_Ljapgolly_scalajs_react_vdom_TagLite__apply__T__sci_Seq__Ljapgolly_scalajs_react_vdom_TagOf(this$10, self$1, xs$1);
   }));
-  this.Lmonapp_Main$__f_MainLayout = $n(this$74.renderWith__F1__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep(r)).build__Ljapgolly_scalajs_react_CtorType$Summoner__Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$ComponentWithRoot($m_Ljapgolly_scalajs_react_CtorType$Summoner$().summonN__Ljapgolly_scalajs_react_internal_Singleton__Ljapgolly_scalajs_react_CtorType$Summoner($m_Ljapgolly_scalajs_react_internal_Singleton$().Ljapgolly_scalajs_react_internal_Singleton$__f_BoxUnit));
+  this.Lmonapp_Main$__f_MainLayout = $n(this$11.renderWith__F1__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$LastStep(r)).build__Ljapgolly_scalajs_react_CtorType$Summoner__Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$ComponentWithRoot($m_Ljapgolly_scalajs_react_CtorType$Summoner$().summonN__Ljapgolly_scalajs_react_internal_Singleton__Ljapgolly_scalajs_react_CtorType$Summoner($m_Ljapgolly_scalajs_react_internal_Singleton$().Ljapgolly_scalajs_react_internal_Singleton$__f_BoxUnit));
 }
 $c_Lmonapp_Main$.prototype = new $h_O();
 $c_Lmonapp_Main$.prototype.constructor = $c_Lmonapp_Main$;
@@ -4943,18 +4748,6 @@ function $m_RTLong$() {
   }
   return $n_RTLong$;
 }
-function $is_F0(obj) {
-  return (!(!((obj && obj.$classData) && obj.$classData.ancestors.F0)));
-}
-function $as_F0(obj) {
-  return (($is_F0(obj) || (obj === null)) ? obj : $throwClassCastException(obj, "scala.Function0"));
-}
-function $isArrayOf_F0(obj, depth) {
-  return (!(!(((obj && obj.$classData) && (obj.$classData.arrayDepth === depth)) && obj.$classData.arrayBase.ancestors.F0)));
-}
-function $asArrayOf_F0(obj, depth) {
-  return (($isArrayOf_F0(obj, depth) || (obj === null)) ? obj : $throwArrayCastException(obj, "Lscala.Function0;", depth));
-}
 function $f_F1__compose__F1__F1($thiz, g) {
   return new $c_sr_AbstractFunction1_$$Lambda$7afc3dd0acc1681fb022ef921c83979087aaa919(((x$2$2) => $thiz.apply__O__O($n(g).apply__O__O(x$2$2))));
 }
@@ -5377,9 +5170,6 @@ $c_sr_ScalaRunTime$.prototype._toString__s_Product__T = (function(x) {
   var this$1 = $n($n(x).productIterator__sc_Iterator());
   var start = ($n(x).productPrefix__T() + "(");
   return $f_sc_IterableOnceOps__mkString__T__T__T__T(this$1, start, ",", ")");
-});
-$c_sr_ScalaRunTime$.prototype.genericWrapArray__O__sci_ArraySeq = (function(xs) {
-  return ((xs === null) ? null : $m_sci_ArraySeq$().unsafeWrapArray__O__sci_ArraySeq(xs));
 });
 $c_sr_ScalaRunTime$.prototype.wrapRefArray__AO__sci_ArraySeq = (function(xs) {
   if ((xs === null)) {
@@ -6255,12 +6045,6 @@ $c_Ljapgolly_scalajs_react_CtorType$ProfunctorN$.prototype.rmap__Ljapgolly_scala
 $c_Ljapgolly_scalajs_react_CtorType$ProfunctorN$.prototype.dimap__Ljapgolly_scalajs_react_CtorType$Nullary__F1__F1__Ljapgolly_scalajs_react_CtorType$Nullary = (function(x, f, g) {
   return new $c_Ljapgolly_scalajs_react_CtorType$Nullary($n(g).apply__O__O($n(x).Ljapgolly_scalajs_react_CtorType$Nullary__f_unmodified), $n(g).compose__F1__F1($n(x).Ljapgolly_scalajs_react_CtorType$Nullary__f_construct), $n(x).Ljapgolly_scalajs_react_CtorType$Nullary__f_mods);
 });
-$c_Ljapgolly_scalajs_react_CtorType$ProfunctorN$.prototype.rmap__O__F1__O = (function(f, m) {
-  return this.rmap__Ljapgolly_scalajs_react_CtorType$Nullary__F1__Ljapgolly_scalajs_react_CtorType$Nullary($as_Ljapgolly_scalajs_react_CtorType$Nullary(f), m);
-});
-$c_Ljapgolly_scalajs_react_CtorType$ProfunctorN$.prototype.dimap__O__F1__F1__O = (function(f, l, r) {
-  return this.dimap__Ljapgolly_scalajs_react_CtorType$Nullary__F1__F1__Ljapgolly_scalajs_react_CtorType$Nullary($as_Ljapgolly_scalajs_react_CtorType$Nullary(f), l, r);
-});
 var $d_Ljapgolly_scalajs_react_CtorType$ProfunctorN$ = new $TypeData().initClass($c_Ljapgolly_scalajs_react_CtorType$ProfunctorN$, "japgolly.scalajs.react.CtorType$ProfunctorN$", ({
   Ljapgolly_scalajs_react_CtorType$ProfunctorN$: 1,
   Ljapgolly_scalajs_react_internal_Profunctor: 1
@@ -6272,66 +6056,6 @@ function $m_Ljapgolly_scalajs_react_CtorType$ProfunctorN$() {
   }
   return $n_Ljapgolly_scalajs_react_CtorType$ProfunctorN$;
 }
-/** @constructor */
-function $c_Ljapgolly_scalajs_react_CtorType$ProfunctorP$() {
-}
-$c_Ljapgolly_scalajs_react_CtorType$ProfunctorP$.prototype = new $h_O();
-$c_Ljapgolly_scalajs_react_CtorType$ProfunctorP$.prototype.constructor = $c_Ljapgolly_scalajs_react_CtorType$ProfunctorP$;
-/** @constructor */
-function $h_Ljapgolly_scalajs_react_CtorType$ProfunctorP$() {
-}
-$h_Ljapgolly_scalajs_react_CtorType$ProfunctorP$.prototype = $c_Ljapgolly_scalajs_react_CtorType$ProfunctorP$.prototype;
-$c_Ljapgolly_scalajs_react_CtorType$ProfunctorP$.prototype.rmap__Ljapgolly_scalajs_react_CtorType$Props__F1__Ljapgolly_scalajs_react_CtorType$Props = (function(ct, g) {
-  var fn = $n(ct).Ljapgolly_scalajs_react_CtorType$Props__f_construct;
-  return new $c_Ljapgolly_scalajs_react_CtorType$Props(new $c_sjsr_AnonFunction2_$$Lambda$770e9b86e03b055b1d78d82135c9f39ea48d32d7(((p, m) => $n(g).apply__O__O($n(fn).apply__O__O__O(p, m)))), $n(ct).Ljapgolly_scalajs_react_CtorType$Props__f_mods);
-});
-$c_Ljapgolly_scalajs_react_CtorType$ProfunctorP$.prototype.dimap__Ljapgolly_scalajs_react_CtorType$Props__F1__F1__Ljapgolly_scalajs_react_CtorType$Props = (function(ct, f, g) {
-  var fn = $n(ct).Ljapgolly_scalajs_react_CtorType$Props__f_construct;
-  return new $c_Ljapgolly_scalajs_react_CtorType$Props(new $c_sjsr_AnonFunction2_$$Lambda$770e9b86e03b055b1d78d82135c9f39ea48d32d7(((p, m) => $n(g).apply__O__O($n(fn).apply__O__O__O($n(f).apply__O__O(p), m)))), $n(ct).Ljapgolly_scalajs_react_CtorType$Props__f_mods);
-});
-$c_Ljapgolly_scalajs_react_CtorType$ProfunctorP$.prototype.rmap__O__F1__O = (function(f, m) {
-  return this.rmap__Ljapgolly_scalajs_react_CtorType$Props__F1__Ljapgolly_scalajs_react_CtorType$Props($as_Ljapgolly_scalajs_react_CtorType$Props(f), m);
-});
-$c_Ljapgolly_scalajs_react_CtorType$ProfunctorP$.prototype.dimap__O__F1__F1__O = (function(f, l, r) {
-  return this.dimap__Ljapgolly_scalajs_react_CtorType$Props__F1__F1__Ljapgolly_scalajs_react_CtorType$Props($as_Ljapgolly_scalajs_react_CtorType$Props(f), l, r);
-});
-var $d_Ljapgolly_scalajs_react_CtorType$ProfunctorP$ = new $TypeData().initClass($c_Ljapgolly_scalajs_react_CtorType$ProfunctorP$, "japgolly.scalajs.react.CtorType$ProfunctorP$", ({
-  Ljapgolly_scalajs_react_CtorType$ProfunctorP$: 1,
-  Ljapgolly_scalajs_react_internal_Profunctor: 1
-}));
-var $n_Ljapgolly_scalajs_react_CtorType$ProfunctorP$;
-function $m_Ljapgolly_scalajs_react_CtorType$ProfunctorP$() {
-  if ((!$n_Ljapgolly_scalajs_react_CtorType$ProfunctorP$)) {
-    $n_Ljapgolly_scalajs_react_CtorType$ProfunctorP$ = new $c_Ljapgolly_scalajs_react_CtorType$ProfunctorP$();
-  }
-  return $n_Ljapgolly_scalajs_react_CtorType$ProfunctorP$;
-}
-/** @constructor */
-function $c_Ljapgolly_scalajs_react_CtorType$Props(construct, mods) {
-  this.Ljapgolly_scalajs_react_CtorType$Props__f_construct = null;
-  this.Ljapgolly_scalajs_react_CtorType$Props__f_mods = null;
-  this.Ljapgolly_scalajs_react_CtorType$Props__f_construct = construct;
-  this.Ljapgolly_scalajs_react_CtorType$Props__f_mods = mods;
-}
-$c_Ljapgolly_scalajs_react_CtorType$Props.prototype = new $h_Ljapgolly_scalajs_react_CtorType();
-$c_Ljapgolly_scalajs_react_CtorType$Props.prototype.constructor = $c_Ljapgolly_scalajs_react_CtorType$Props;
-/** @constructor */
-function $h_Ljapgolly_scalajs_react_CtorType$Props() {
-}
-$h_Ljapgolly_scalajs_react_CtorType$Props.prototype = $c_Ljapgolly_scalajs_react_CtorType$Props.prototype;
-function $as_Ljapgolly_scalajs_react_CtorType$Props(obj) {
-  return (((obj instanceof $c_Ljapgolly_scalajs_react_CtorType$Props) || (obj === null)) ? obj : $throwClassCastException(obj, "japgolly.scalajs.react.CtorType$Props"));
-}
-function $isArrayOf_Ljapgolly_scalajs_react_CtorType$Props(obj, depth) {
-  return (!(!(((obj && obj.$classData) && (obj.$classData.arrayDepth === depth)) && obj.$classData.arrayBase.ancestors.Ljapgolly_scalajs_react_CtorType$Props)));
-}
-function $asArrayOf_Ljapgolly_scalajs_react_CtorType$Props(obj, depth) {
-  return (($isArrayOf_Ljapgolly_scalajs_react_CtorType$Props(obj, depth) || (obj === null)) ? obj : $throwArrayCastException(obj, "Ljapgolly.scalajs.react.CtorType$Props;", depth));
-}
-var $d_Ljapgolly_scalajs_react_CtorType$Props = new $TypeData().initClass($c_Ljapgolly_scalajs_react_CtorType$Props, "japgolly.scalajs.react.CtorType$Props", ({
-  Ljapgolly_scalajs_react_CtorType$Props: 1,
-  Ljapgolly_scalajs_react_CtorType: 1
-}));
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_CtorType$Summoner$$anon$1(f$8, p$3) {
   this.Ljapgolly_scalajs_react_CtorType$Summoner$$anon$1__f_summon = null;
@@ -6349,15 +6073,6 @@ var $d_Ljapgolly_scalajs_react_CtorType$Summoner$$anon$1 = new $TypeData().initC
   Ljapgolly_scalajs_react_CtorType$Summoner$$anon$1: 1,
   Ljapgolly_scalajs_react_CtorType$Summoner: 1
 }));
-function $f_Ljapgolly_scalajs_react_StateAccess$ModState__modState__F1__O($thiz, mod) {
-  var $x_1 = new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d((() => {
-    var this$1 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-    var this$2 = $n(this$1.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
-    return new $c_Ljapgolly_scalajs_react_callback_CallbackTo(this$2.Ljapgolly_scalajs_react_util_EffectCallback$callback$__f_empty);
-  }));
-  var this$3 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-  return $thiz.modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O(mod, $x_1, this$3.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync);
-}
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_Js$() {
 }
@@ -6368,7 +6083,10 @@ function $h_Ljapgolly_scalajs_react_component_Js$() {
 }
 $h_Ljapgolly_scalajs_react_component_Js$.prototype = $c_Ljapgolly_scalajs_react_component_Js$.prototype;
 $c_Ljapgolly_scalajs_react_component_Js$.prototype.component__Ljapgolly_scalajs_react_facade_package$HasDisplayName__Ljapgolly_scalajs_react_CtorType$Summoner__Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$ComponentWithRoot = (function(rc, s) {
-  var c = $as_Ljapgolly_scalajs_react_CtorType($n($n(s).Ljapgolly_scalajs_react_CtorType$Summoner$$anon$1__f_pf).rmap__O__F1__O($n($n(s).Ljapgolly_scalajs_react_CtorType$Summoner$$anon$1__f_summon).apply__O__O(rc), new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((r) => $m_Ljapgolly_scalajs_react_component_Js$().unmounted__Ljapgolly_scalajs_react_facade_React$ComponentElement__Ljapgolly_scalajs_react_component_Js$UnmountedWithRoot(r)))));
+  var this$1 = $n($n(s).Ljapgolly_scalajs_react_CtorType$Summoner$$anon$1__f_pf);
+  var f = $n($n(s).Ljapgolly_scalajs_react_CtorType$Summoner$$anon$1__f_summon).apply__O__O(rc);
+  var m = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((r) => $m_Ljapgolly_scalajs_react_component_Js$().unmounted__Ljapgolly_scalajs_react_facade_React$ComponentElement__Ljapgolly_scalajs_react_component_Js$UnmountedWithRoot(r)));
+  var c = this$1.rmap__Ljapgolly_scalajs_react_CtorType$Nullary__F1__Ljapgolly_scalajs_react_CtorType$Nullary($as_Ljapgolly_scalajs_react_CtorType$Nullary(f), m);
   var pf = $n(s).Ljapgolly_scalajs_react_CtorType$Summoner$$anon$1__f_pf;
   return new $c_Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$$anon$1(rc, c, pf, this);
 });
@@ -6390,8 +6108,6 @@ function $m_Ljapgolly_scalajs_react_component_Js$() {
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillUnmount(raw, evidence$1, evidence$2) {
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_f = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_a = null;
   $ct_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__Ljapgolly_scalajs_react_facade_React$Component__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__(this, raw, evidence$1, evidence$2);
 }
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillUnmount.prototype = new $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base();
@@ -6410,8 +6126,6 @@ var $d_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillUnmount
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillUpdate(raw, nextProps, nextState, evidence$1, evidence$2) {
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_f = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_a = null;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillUpdate__f_nextProps = null;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillUpdate__f_nextState = null;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillUpdate__f_nextProps = nextProps;
@@ -6434,8 +6148,6 @@ var $d_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillUpdate 
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$GetSnapshotBeforeUpdate(raw, prevProps, prevState, evidence$1, evidence$2) {
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_f = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_a = null;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$GetSnapshotBeforeUpdate__f_prevProps = null;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$GetSnapshotBeforeUpdate__f_prevState = null;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$GetSnapshotBeforeUpdate__f_prevProps = prevProps;
@@ -6458,8 +6170,6 @@ var $d_Ljapgolly_scalajs_react_component_builder_LifecycleF$GetSnapshotBeforeUpd
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ShouldComponentUpdate(raw, nextProps, nextState, evidence$1, evidence$2) {
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_f = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_a = null;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ShouldComponentUpdate__f_nextProps = null;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ShouldComponentUpdate__f_nextState = null;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ShouldComponentUpdate__f_nextProps = nextProps;
@@ -6503,21 +6213,8 @@ var $d_Ljapgolly_scalajs_react_util_Trampoline$Delay = new $TypeData().initClass
   Ljapgolly_scalajs_react_util_Trampoline$Delay: 1,
   Ljapgolly_scalajs_react_util_Trampoline: 1
 }));
-/** @constructor */
-function $c_Ljapgolly_scalajs_react_util_Trampoline$FlatMap(from, f) {
-  this.Ljapgolly_scalajs_react_util_Trampoline$FlatMap__f_from = null;
-  this.Ljapgolly_scalajs_react_util_Trampoline$FlatMap__f_f = null;
-  this.Ljapgolly_scalajs_react_util_Trampoline$FlatMap__f_from = from;
-  this.Ljapgolly_scalajs_react_util_Trampoline$FlatMap__f_f = f;
-}
-$c_Ljapgolly_scalajs_react_util_Trampoline$FlatMap.prototype = new $h_O();
-$c_Ljapgolly_scalajs_react_util_Trampoline$FlatMap.prototype.constructor = $c_Ljapgolly_scalajs_react_util_Trampoline$FlatMap;
-/** @constructor */
-function $h_Ljapgolly_scalajs_react_util_Trampoline$FlatMap() {
-}
-$h_Ljapgolly_scalajs_react_util_Trampoline$FlatMap.prototype = $c_Ljapgolly_scalajs_react_util_Trampoline$FlatMap.prototype;
 function $as_Ljapgolly_scalajs_react_util_Trampoline$FlatMap(obj) {
-  return (((obj instanceof $c_Ljapgolly_scalajs_react_util_Trampoline$FlatMap) || (obj === null)) ? obj : $throwClassCastException(obj, "japgolly.scalajs.react.util.Trampoline$FlatMap"));
+  return ((false || (obj === null)) ? obj : $throwClassCastException(obj, "japgolly.scalajs.react.util.Trampoline$FlatMap"));
 }
 function $isArrayOf_Ljapgolly_scalajs_react_util_Trampoline$FlatMap(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.arrayDepth === depth)) && obj.$classData.arrayBase.ancestors.Ljapgolly_scalajs_react_util_Trampoline$FlatMap)));
@@ -6525,10 +6222,6 @@ function $isArrayOf_Ljapgolly_scalajs_react_util_Trampoline$FlatMap(obj, depth) 
 function $asArrayOf_Ljapgolly_scalajs_react_util_Trampoline$FlatMap(obj, depth) {
   return (($isArrayOf_Ljapgolly_scalajs_react_util_Trampoline$FlatMap(obj, depth) || (obj === null)) ? obj : $throwArrayCastException(obj, "Ljapgolly.scalajs.react.util.Trampoline$FlatMap;", depth));
 }
-var $d_Ljapgolly_scalajs_react_util_Trampoline$FlatMap = new $TypeData().initClass($c_Ljapgolly_scalajs_react_util_Trampoline$FlatMap, "japgolly.scalajs.react.util.Trampoline$FlatMap", ({
-  Ljapgolly_scalajs_react_util_Trampoline$FlatMap: 1,
-  Ljapgolly_scalajs_react_util_Trampoline: 1
-}));
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_util_Trampoline$Pure(value) {
   this.Ljapgolly_scalajs_react_util_Trampoline$Pure__f_value = null;
@@ -6590,41 +6283,6 @@ function $m_Ljapgolly_scalajs_react_vdom_Attr$ClassName$() {
     $n_Ljapgolly_scalajs_react_vdom_Attr$ClassName$ = new $c_Ljapgolly_scalajs_react_vdom_Attr$ClassName$();
   }
   return $n_Ljapgolly_scalajs_react_vdom_Attr$ClassName$;
-}
-/** @constructor */
-function $c_Ljapgolly_scalajs_react_vdom_Attr$Event(name) {
-  this.Ljapgolly_scalajs_react_vdom_Attr__f_attrName = null;
-  this.Ljapgolly_scalajs_react_vdom_Attr$Event__f_name = null;
-  this.Ljapgolly_scalajs_react_vdom_Attr$Event__f_name = name;
-  $ct_Ljapgolly_scalajs_react_vdom_Attr__T__(this, name);
-}
-$c_Ljapgolly_scalajs_react_vdom_Attr$Event.prototype = new $h_Ljapgolly_scalajs_react_vdom_Attr();
-$c_Ljapgolly_scalajs_react_vdom_Attr$Event.prototype.constructor = $c_Ljapgolly_scalajs_react_vdom_Attr$Event;
-/** @constructor */
-function $h_Ljapgolly_scalajs_react_vdom_Attr$Event() {
-}
-$h_Ljapgolly_scalajs_react_vdom_Attr$Event.prototype = $c_Ljapgolly_scalajs_react_vdom_Attr$Event.prototype;
-$c_Ljapgolly_scalajs_react_vdom_Attr$Event.prototype.$colon$eq__O__F2__Ljapgolly_scalajs_react_vdom_TagMod = (function(a, t) {
-  var f$1 = new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((b) => {
-    var b$1 = $as_Ljapgolly_scalajs_react_vdom_VdomBuilder(b);
-    $n(t).apply__O__O__O(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((f) => {
-      $n($n(b$1).Ljapgolly_scalajs_react_vdom_VdomBuilder$ToRawReactElement__f_addEventHandler).apply__O__O__O(this.Ljapgolly_scalajs_react_vdom_Attr$Event__f_name, f);
-    })), a);
-  }));
-  return new $c_Ljapgolly_scalajs_react_vdom_TagMod$$anon$3(f$1);
-});
-$c_Ljapgolly_scalajs_react_vdom_Attr$Event.prototype.$minus$minus$greater__F0__F1__Ljapgolly_scalajs_react_vdom_TagMod = (function(callback, F) {
-  return this.$colon$eq__O__F2__Ljapgolly_scalajs_react_vdom_TagMod($n(F).apply__O__O(callback), $m_Ljapgolly_scalajs_react_vdom_Attr$ValueType$().Ljapgolly_scalajs_react_vdom_Attr$ValueType$__f_direct);
-});
-var $d_Ljapgolly_scalajs_react_vdom_Attr$Event = new $TypeData().initClass($c_Ljapgolly_scalajs_react_vdom_Attr$Event, "japgolly.scalajs.react.vdom.Attr$Event", ({
-  Ljapgolly_scalajs_react_vdom_Attr$Event: 1,
-  Ljapgolly_scalajs_react_vdom_Attr: 1
-}));
-function $f_Ljapgolly_scalajs_react_vdom_Attr$EventCallback2__dispatch__Ljapgolly_scalajs_react_util_Effect$Dispatch__F1($thiz, F) {
-  return new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((fa) => {
-    var fa$1 = $as_F0(fa);
-    return $f_Ljapgolly_scalajs_react_util_Effect$Dispatch$WithDefaults__dispatchFn__F0__sjs_js_Function0($n(F), fa$1);
-  }));
 }
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_vdom_Exports$() {
@@ -7744,120 +7402,6 @@ var $d_Lmonapp_Main$$anon$2 = new $TypeData().initClass($c_Lmonapp_Main$$anon$2,
   F1: 1
 }));
 /** @constructor */
-function $c_Lmonapp_Main$$anon$3() {
-}
-$c_Lmonapp_Main$$anon$3.prototype = new $h_s_Conversion();
-$c_Lmonapp_Main$$anon$3.prototype.constructor = $c_Lmonapp_Main$$anon$3;
-/** @constructor */
-function $h_Lmonapp_Main$$anon$3() {
-}
-$h_Lmonapp_Main$$anon$3.prototype = $c_Lmonapp_Main$$anon$3.prototype;
-$c_Lmonapp_Main$$anon$3.prototype.apply__O__O = (function(x) {
-  var _$1 = ((x === null) ? null : $n($as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1(x)).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1__f_name);
-  $m_Lmonapp_Main$();
-  return new $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step2(_$1, $m_Ljapgolly_scalajs_react_component_builder_InitState$Stateless$());
-});
-var $d_Lmonapp_Main$$anon$3 = new $TypeData().initClass($c_Lmonapp_Main$$anon$3, "monapp.Main$$anon$3", ({
-  Lmonapp_Main$$anon$3: 1,
-  s_Conversion: 1,
-  F1: 1
-}));
-/** @constructor */
-function $c_Lmonapp_Main$$anon$4() {
-}
-$c_Lmonapp_Main$$anon$4.prototype = new $h_s_Conversion();
-$c_Lmonapp_Main$$anon$4.prototype.constructor = $c_Lmonapp_Main$$anon$4;
-/** @constructor */
-function $h_Lmonapp_Main$$anon$4() {
-}
-$h_Lmonapp_Main$$anon$4.prototype = $c_Lmonapp_Main$$anon$4.prototype;
-$c_Lmonapp_Main$$anon$4.prototype.apply__O__O = (function(x) {
-  var x$1 = ((x === null) ? null : $n($as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1(x)).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1__f_name);
-  $m_Lmonapp_Main$();
-  return $n($as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step2(new $c_Lmonapp_Main$$anon$3().apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1(x$1)))).noBackend__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3();
-});
-var $d_Lmonapp_Main$$anon$4 = new $TypeData().initClass($c_Lmonapp_Main$$anon$4, "monapp.Main$$anon$4", ({
-  Lmonapp_Main$$anon$4: 1,
-  s_Conversion: 1,
-  F1: 1
-}));
-/** @constructor */
-function $c_Lmonapp_Main$$anon$5() {
-}
-$c_Lmonapp_Main$$anon$5.prototype = new $h_s_Conversion();
-$c_Lmonapp_Main$$anon$5.prototype.constructor = $c_Lmonapp_Main$$anon$5;
-/** @constructor */
-function $h_Lmonapp_Main$$anon$5() {
-}
-$h_Lmonapp_Main$$anon$5.prototype = $c_Lmonapp_Main$$anon$5.prototype;
-$c_Lmonapp_Main$$anon$5.prototype.apply__O__O = (function(x) {
-  var _$1 = ((x === null) ? null : $n($as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1(x)).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1__f_name);
-  $m_Lmonapp_Main$();
-  return new $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step2(_$1, $m_Ljapgolly_scalajs_react_component_builder_InitState$Stateless$());
-});
-var $d_Lmonapp_Main$$anon$5 = new $TypeData().initClass($c_Lmonapp_Main$$anon$5, "monapp.Main$$anon$5", ({
-  Lmonapp_Main$$anon$5: 1,
-  s_Conversion: 1,
-  F1: 1
-}));
-/** @constructor */
-function $c_Lmonapp_Main$$anon$6() {
-}
-$c_Lmonapp_Main$$anon$6.prototype = new $h_s_Conversion();
-$c_Lmonapp_Main$$anon$6.prototype.constructor = $c_Lmonapp_Main$$anon$6;
-/** @constructor */
-function $h_Lmonapp_Main$$anon$6() {
-}
-$h_Lmonapp_Main$$anon$6.prototype = $c_Lmonapp_Main$$anon$6.prototype;
-$c_Lmonapp_Main$$anon$6.prototype.apply__O__O = (function(x) {
-  var x$1 = ((x === null) ? null : $n($as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1(x)).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1__f_name);
-  $m_Lmonapp_Main$();
-  return $n($as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step2(new $c_Lmonapp_Main$$anon$5().apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1(x$1)))).noBackend__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3();
-});
-var $d_Lmonapp_Main$$anon$6 = new $TypeData().initClass($c_Lmonapp_Main$$anon$6, "monapp.Main$$anon$6", ({
-  Lmonapp_Main$$anon$6: 1,
-  s_Conversion: 1,
-  F1: 1
-}));
-/** @constructor */
-function $c_Lmonapp_Main$$anon$8() {
-}
-$c_Lmonapp_Main$$anon$8.prototype = new $h_s_Conversion();
-$c_Lmonapp_Main$$anon$8.prototype.constructor = $c_Lmonapp_Main$$anon$8;
-/** @constructor */
-function $h_Lmonapp_Main$$anon$8() {
-}
-$h_Lmonapp_Main$$anon$8.prototype = $c_Lmonapp_Main$$anon$8.prototype;
-$c_Lmonapp_Main$$anon$8.prototype.apply__O__O = (function(x) {
-  var _$1 = ((x === null) ? null : $n($as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1(x)).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1__f_name);
-  $m_Lmonapp_Main$();
-  return new $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step2(_$1, $m_Ljapgolly_scalajs_react_component_builder_InitState$Stateless$());
-});
-var $d_Lmonapp_Main$$anon$8 = new $TypeData().initClass($c_Lmonapp_Main$$anon$8, "monapp.Main$$anon$8", ({
-  Lmonapp_Main$$anon$8: 1,
-  s_Conversion: 1,
-  F1: 1
-}));
-/** @constructor */
-function $c_Lmonapp_Main$$anon$9() {
-}
-$c_Lmonapp_Main$$anon$9.prototype = new $h_s_Conversion();
-$c_Lmonapp_Main$$anon$9.prototype.constructor = $c_Lmonapp_Main$$anon$9;
-/** @constructor */
-function $h_Lmonapp_Main$$anon$9() {
-}
-$h_Lmonapp_Main$$anon$9.prototype = $c_Lmonapp_Main$$anon$9.prototype;
-$c_Lmonapp_Main$$anon$9.prototype.apply__O__O = (function(x) {
-  var x$1 = ((x === null) ? null : $n($as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1(x)).Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1__f_name);
-  $m_Lmonapp_Main$();
-  return $n($as_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step2(new $c_Lmonapp_Main$$anon$8().apply__O__O(new $c_Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step1(x$1)))).noBackend__Ljapgolly_scalajs_react_component_builder_ComponentBuilder$Step3();
-});
-var $d_Lmonapp_Main$$anon$9 = new $TypeData().initClass($c_Lmonapp_Main$$anon$9, "monapp.Main$$anon$9", ({
-  Lmonapp_Main$$anon$9: 1,
-  s_Conversion: 1,
-  F1: 1
-}));
-/** @constructor */
 function $c_s_$less$colon$less() {
 }
 $c_s_$less$colon$less.prototype = new $h_O();
@@ -8449,35 +7993,7 @@ function $f_Ljapgolly_scalajs_react_util_Effect$UnsafeSync__transSync__F0__Ljapg
   return (($thiz === g) ? $n(ga).apply__O() : $thiz.delay__F0__O(new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d((() => $n(g).runSync__F0__O(ga)))));
 }
 /** @constructor */
-function $c_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$() {
-  this.Ljapgolly_scalajs_react_vdom_Attr$EventCallback$__f_defaultSync = null;
-  $n_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$ = this;
-  var this$1 = $m_Ljapgolly_scalajs_react_util_DefaultEffects$();
-  var F = this$1.Ljapgolly_scalajs_react_util_DefaultEffects$__f_Sync;
-  this.Ljapgolly_scalajs_react_vdom_Attr$EventCallback$__f_defaultSync = $f_Ljapgolly_scalajs_react_vdom_Attr$EventCallback2__dispatch__Ljapgolly_scalajs_react_util_Effect$Dispatch__F1(this, F);
-}
-$c_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$.prototype = new $h_O();
-$c_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$.prototype.constructor = $c_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$;
-/** @constructor */
-function $h_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$() {
-}
-$h_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$.prototype = $c_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$.prototype;
-var $d_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$ = new $TypeData().initClass($c_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$, "japgolly.scalajs.react.vdom.Attr$EventCallback$", ({
-  Ljapgolly_scalajs_react_vdom_Attr$EventCallback$: 1,
-  Ljapgolly_scalajs_react_vdom_Attr$EventCallback1: 1,
-  Ljapgolly_scalajs_react_vdom_Attr$EventCallback2: 1,
-  Ljapgolly_scalajs_react_vdom_Attr$EventCallback3: 1
-}));
-var $n_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$;
-function $m_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$() {
-  if ((!$n_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$)) {
-    $n_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$ = new $c_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$();
-  }
-  return $n_Ljapgolly_scalajs_react_vdom_Attr$EventCallback$;
-}
-/** @constructor */
 function $c_Ljapgolly_scalajs_react_vdom_HtmlAttrAndStyles$() {
-  this.Ljapgolly_scalajs_react_vdom_HtmlAttrAndStyles$__f_onClick = null;
   $n_Ljapgolly_scalajs_react_vdom_HtmlAttrAndStyles$ = this;
   $f_Ljapgolly_scalajs_react_vdom_HtmlAttrs__$init$__V(this);
 }
@@ -8500,21 +8016,14 @@ function $m_Ljapgolly_scalajs_react_vdom_HtmlAttrAndStyles$() {
   }
   return $n_Ljapgolly_scalajs_react_vdom_HtmlAttrAndStyles$;
 }
-function $ct_Ljapgolly_scalajs_react_vdom_TagOf__T__sci_List__($thiz, tag, modifiers) {
-  $thiz.Ljapgolly_scalajs_react_vdom_TagOf__f_tag = tag;
-  $thiz.Ljapgolly_scalajs_react_vdom_TagOf__f_modifiers = modifiers;
-  return $thiz;
-}
-function $ct_Ljapgolly_scalajs_react_vdom_TagOf__T__($thiz, tag) {
-  $ct_Ljapgolly_scalajs_react_vdom_TagOf__T__sci_List__($thiz, tag, $m_sci_Nil$());
-  return $thiz;
-}
 /** @constructor */
-function $c_Ljapgolly_scalajs_react_vdom_TagOf() {
+function $c_Ljapgolly_scalajs_react_vdom_TagOf(tag, modifiers) {
   this.Ljapgolly_scalajs_react_vdom_TagOf__f_tag = null;
   this.Ljapgolly_scalajs_react_vdom_TagOf__f_modifiers = null;
   this.Ljapgolly_scalajs_react_vdom_TagOf__f_rawElement$lzy1 = null;
   this.Ljapgolly_scalajs_react_vdom_TagOf__f_rawElementbitmap$1 = false;
+  this.Ljapgolly_scalajs_react_vdom_TagOf__f_tag = tag;
+  this.Ljapgolly_scalajs_react_vdom_TagOf__f_modifiers = modifiers;
 }
 $c_Ljapgolly_scalajs_react_vdom_TagOf.prototype = new $h_O();
 $c_Ljapgolly_scalajs_react_vdom_TagOf.prototype.constructor = $c_Ljapgolly_scalajs_react_vdom_TagOf;
@@ -8561,29 +8070,6 @@ $c_Ljapgolly_scalajs_react_vdom_TagOf.prototype.toString__T = (function() {
 });
 var $d_Ljapgolly_scalajs_react_vdom_TagOf = new $TypeData().initClass($c_Ljapgolly_scalajs_react_vdom_TagOf, "japgolly.scalajs.react.vdom.TagOf", ({
   Ljapgolly_scalajs_react_vdom_TagOf: 1,
-  Ljapgolly_scalajs_react_vdom_TagMod: 1,
-  Ljapgolly_scalajs_react_vdom_VdomNode: 1,
-  Ljapgolly_scalajs_react_vdom_VdomElement: 1
-}));
-/** @constructor */
-function $c_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1(n$2) {
-  this.Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1__f_n$1 = null;
-  this.Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1__f_n$1 = n$2;
-}
-$c_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1.prototype = new $h_O();
-$c_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1.prototype.constructor = $c_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1;
-/** @constructor */
-function $h_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1() {
-}
-$h_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1.prototype = $c_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1.prototype;
-$c_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1.prototype.applyTo__Ljapgolly_scalajs_react_vdom_VdomBuilder__V = (function(b) {
-  $n($n(b).Ljapgolly_scalajs_react_vdom_VdomBuilder$ToRawReactElement__f_appendChild).apply__O__O(this.Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1__f_n$1);
-});
-$c_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1.prototype.rawNode__O = (function() {
-  return this.Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1__f_n$1;
-});
-var $d_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1 = new $TypeData().initClass($c_Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1, "japgolly.scalajs.react.vdom.VdomElement$$anon$1", ({
-  Ljapgolly_scalajs_react_vdom_VdomElement$$anon$1: 1,
   Ljapgolly_scalajs_react_vdom_TagMod: 1,
   Ljapgolly_scalajs_react_vdom_VdomNode: 1,
   Ljapgolly_scalajs_react_vdom_VdomElement: 1
@@ -8892,15 +8378,6 @@ $c_s_util_Try.prototype.constructor = $c_s_util_Try;
 function $h_s_util_Try() {
 }
 $h_s_util_Try.prototype = $c_s_util_Try.prototype;
-function $as_s_util_Try(obj) {
-  return (((obj instanceof $c_s_util_Try) || (obj === null)) ? obj : $throwClassCastException(obj, "scala.util.Try"));
-}
-function $isArrayOf_s_util_Try(obj, depth) {
-  return (!(!(((obj && obj.$classData) && (obj.$classData.arrayDepth === depth)) && obj.$classData.arrayBase.ancestors.s_util_Try)));
-}
-function $asArrayOf_s_util_Try(obj, depth) {
-  return (($isArrayOf_s_util_Try(obj, depth) || (obj === null)) ? obj : $throwArrayCastException(obj, "Lscala.util.Try;", depth));
-}
 function $is_Ljapgolly_scalajs_react_component_Js$UnmountedWithRoot(obj) {
   return (!(!((obj && obj.$classData) && obj.$classData.ancestors.Ljapgolly_scalajs_react_component_Js$UnmountedWithRoot)));
 }
@@ -8931,70 +8408,14 @@ function $isArrayOf_Ljapgolly_scalajs_react_component_builder_InitState$DerivedF
 function $asArrayOf_Ljapgolly_scalajs_react_component_builder_InitState$DerivedFromPropsAndState(obj, depth) {
   return (($isArrayOf_Ljapgolly_scalajs_react_component_builder_InitState$DerivedFromPropsAndState(obj, depth) || (obj === null)) ? obj : $throwArrayCastException(obj, "Ljapgolly.scalajs.react.component.builder.InitState$DerivedFromPropsAndState;", depth));
 }
-/** @constructor */
-function $c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState(fn) {
-  this.Ljapgolly_scalajs_react_component_builder_InitState$InitialState__f_fn = null;
-  this.Ljapgolly_scalajs_react_component_builder_InitState$InitialState__f_fn = fn;
-}
-$c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState.prototype = new $h_O();
-$c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState.prototype.constructor = $c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState;
-/** @constructor */
-function $h_Ljapgolly_scalajs_react_component_builder_InitState$InitialState() {
-}
-$h_Ljapgolly_scalajs_react_component_builder_InitState$InitialState.prototype = $c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState.prototype;
-$c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState.prototype.productIterator__sc_Iterator = (function() {
-  return new $c_s_Product$$anon$1(this);
-});
-$c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState.prototype.hashCode__I = (function() {
-  return $m_s_util_hashing_MurmurHash3$().productHash__s_Product__I__Z__I(this, (-1350035791), true);
-});
-$c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState.prototype.equals__O__Z = (function(x$0) {
-  if ((this === x$0)) {
-    return true;
-  } else if ((x$0 instanceof $c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState)) {
-    var x$0$2 = $as_Ljapgolly_scalajs_react_component_builder_InitState$InitialState(x$0);
-    var x = this.Ljapgolly_scalajs_react_component_builder_InitState$InitialState__f_fn;
-    var x$2 = $n(x$0$2).Ljapgolly_scalajs_react_component_builder_InitState$InitialState__f_fn;
-    return ((x === null) ? (x$2 === null) : $n(x).equals__O__Z(x$2));
-  } else {
-    return false;
-  }
-});
-$c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState.prototype.toString__T = (function() {
-  return $m_sr_ScalaRunTime$()._toString__s_Product__T(this);
-});
-$c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState.prototype.productArity__I = (function() {
-  return 1;
-});
-$c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState.prototype.productPrefix__T = (function() {
-  return "InitialState";
-});
-$c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState.prototype.productElement__I__O = (function(n) {
-  if ((n === 0)) {
-    return this.Ljapgolly_scalajs_react_component_builder_InitState$InitialState__f_fn;
-  }
-  throw $ct_jl_IndexOutOfBoundsException__T__(new $c_jl_IndexOutOfBoundsException(), ("" + n));
-});
 function $as_Ljapgolly_scalajs_react_component_builder_InitState$InitialState(obj) {
-  return (((obj instanceof $c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState) || (obj === null)) ? obj : $throwClassCastException(obj, "japgolly.scalajs.react.component.builder.InitState$InitialState"));
+  return ((false || (obj === null)) ? obj : $throwClassCastException(obj, "japgolly.scalajs.react.component.builder.InitState$InitialState"));
 }
 function $isArrayOf_Ljapgolly_scalajs_react_component_builder_InitState$InitialState(obj, depth) {
   return (!(!(((obj && obj.$classData) && (obj.$classData.arrayDepth === depth)) && obj.$classData.arrayBase.ancestors.Ljapgolly_scalajs_react_component_builder_InitState$InitialState)));
 }
 function $asArrayOf_Ljapgolly_scalajs_react_component_builder_InitState$InitialState(obj, depth) {
   return (($isArrayOf_Ljapgolly_scalajs_react_component_builder_InitState$InitialState(obj, depth) || (obj === null)) ? obj : $throwArrayCastException(obj, "Ljapgolly.scalajs.react.component.builder.InitState$InitialState;", depth));
-}
-var $d_Ljapgolly_scalajs_react_component_builder_InitState$InitialState = new $TypeData().initClass($c_Ljapgolly_scalajs_react_component_builder_InitState$InitialState, "japgolly.scalajs.react.component.builder.InitState$InitialState", ({
-  Ljapgolly_scalajs_react_component_builder_InitState$InitialState: 1,
-  Ljapgolly_scalajs_react_component_builder_InitState: 1,
-  s_Equals: 1,
-  s_Product: 1,
-  Ljava_io_Serializable: 1
-}));
-function $f_Ljapgolly_scalajs_react_util_Effect$Dispatch$WithDefaults__dispatchFn__F0__sjs_js_Function0($thiz, fa) {
-  return (() => {
-    $thiz.dispatch__O__V($n(fa).apply__O());
-  });
 }
 class $c_jl_ArithmeticException extends $c_jl_RuntimeException {
   constructor(s) {
@@ -11252,7 +10673,8 @@ function $c_Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$$anon$2(fr
   var f = $n(mc$1).apply__O__O($n(from$1).ctor__Ljapgolly_scalajs_react_CtorType());
   var ev$1 = $as_Ljapgolly_scalajs_react_CtorType(f);
   var p = this.Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$$anon$2__f_pf$4;
-  this.Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$$anon$2__f_ctor = $as_Ljapgolly_scalajs_react_CtorType($n(p).dimap__O__F1__F1__O(ev$1, cp$1, mu$1));
+  var this$3 = $n(p);
+  this.Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$$anon$2__f_ctor = this$3.dimap__Ljapgolly_scalajs_react_CtorType$Nullary__F1__F1__Ljapgolly_scalajs_react_CtorType$Nullary($as_Ljapgolly_scalajs_react_CtorType$Nullary(ev$1), cp$1, mu$1);
 }
 $c_Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$$anon$2.prototype = new $h_O();
 $c_Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$$anon$2.prototype.constructor = $c_Ljapgolly_scalajs_react_component_JsBaseComponentTemplate$$anon$2;
@@ -12157,9 +11579,6 @@ var $d_s_reflect_ClassTag$GenericClassTag = new $TypeData().initClass($c_s_refle
   Ljava_io_Serializable: 1,
   s_Equals: 1
 }));
-function $f_Ljapgolly_scalajs_react_component_builder_LifecycleF$StateW__modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O($thiz, mod, callback, G) {
-  return $n($n($as_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base($thiz)).mountedPure__Ljapgolly_scalajs_react_component_Scala$MountedWithRoot()).modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O(mod, callback, G);
-}
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_util_EffectCallback$asyncCallback$() {
   $n_Ljapgolly_scalajs_react_util_EffectCallback$asyncCallback$ = this;
@@ -12175,10 +11594,6 @@ $c_Ljapgolly_scalajs_react_util_EffectCallback$asyncCallback$.prototype.japgolly
 });
 $c_Ljapgolly_scalajs_react_util_EffectCallback$asyncCallback$.prototype.pure__O__O = (function(a) {
   return new $c_Ljapgolly_scalajs_react_callback_AsyncCallback($m_Ljapgolly_scalajs_react_callback_AsyncCallback$().pure__O__F1(a));
-});
-$c_Ljapgolly_scalajs_react_util_EffectCallback$asyncCallback$.prototype.dispatch__O__V = (function(fa) {
-  var fa$1 = ((fa === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_AsyncCallback(fa)).Ljapgolly_scalajs_react_callback_AsyncCallback__f_underlyingRepr);
-  $m_Ljapgolly_scalajs_react_callback_AsyncCallback$().runNow$extension__F1__V(fa$1);
 });
 var $d_Ljapgolly_scalajs_react_util_EffectCallback$asyncCallback$ = new $TypeData().initClass($c_Ljapgolly_scalajs_react_util_EffectCallback$asyncCallback$, "japgolly.scalajs.react.util.EffectCallback$asyncCallback$", ({
   Ljapgolly_scalajs_react_util_EffectCallback$asyncCallback$: 1,
@@ -12600,13 +12015,6 @@ function $m_Ljapgolly_scalajs_react_component_builder_InitState$Stateless$() {
 function $f_Ljapgolly_scalajs_react_component_builder_LifecycleF$StateRW__state__O($thiz) {
   return $n($n($as_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base($thiz)).mountedImpure__Ljapgolly_scalajs_react_component_Scala$MountedWithRoot()).state__O();
 }
-function $f_Ljapgolly_scalajs_react_util_Effect$Sync$WithDefaultDispatch__dispatch__O__V($thiz, fa) {
-  if ((!$thiz.isEmpty__O__Z(fa))) {
-    var CallbackTo_this = ((fa === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(fa)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
-    var this$2 = $n(CallbackTo_this);
-    $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$2);
-  }
-}
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_util_Effect$UnsafeSync$$anon$1() {
   $f_Ljapgolly_scalajs_react_util_Monad__$init$__V(this);
@@ -12621,8 +12029,6 @@ $c_Ljapgolly_scalajs_react_util_Effect$UnsafeSync$$anon$1.prototype.japgolly$sca
 });
 $c_Ljapgolly_scalajs_react_util_Effect$UnsafeSync$$anon$1.prototype.delay__F0__O = (function(a) {
   return $n(a).apply__O();
-});
-$c_Ljapgolly_scalajs_react_util_Effect$UnsafeSync$$anon$1.prototype.dispatch__O__V = (function(a) {
 });
 $c_Ljapgolly_scalajs_react_util_Effect$UnsafeSync$$anon$1.prototype.pure__O__O = (function(a) {
   return a;
@@ -12829,10 +12235,9 @@ $c_s_reflect_ManifestFactory$UnitManifest.prototype.newArray__I__O = (function(l
 });
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_util_EffectCallback$callback$() {
-  this.Ljapgolly_scalajs_react_util_EffectCallback$callback$__f_empty = null;
   $n_Ljapgolly_scalajs_react_util_EffectCallback$callback$ = this;
   $f_Ljapgolly_scalajs_react_util_Monad__$init$__V(this);
-  this.Ljapgolly_scalajs_react_util_EffectCallback$callback$__f_empty = $m_Ljapgolly_scalajs_react_callback_Callback$package$Callback$().Ljapgolly_scalajs_react_callback_Callback$package$Callback$__f_empty;
+  $m_Ljapgolly_scalajs_react_callback_Callback$package$Callback$();
 }
 $c_Ljapgolly_scalajs_react_util_EffectCallback$callback$.prototype = new $h_O();
 $c_Ljapgolly_scalajs_react_util_EffectCallback$callback$.prototype.constructor = $c_Ljapgolly_scalajs_react_util_EffectCallback$callback$;
@@ -12842,19 +12247,11 @@ function $h_Ljapgolly_scalajs_react_util_EffectCallback$callback$() {
 $h_Ljapgolly_scalajs_react_util_EffectCallback$callback$.prototype = $c_Ljapgolly_scalajs_react_util_EffectCallback$callback$.prototype;
 $c_Ljapgolly_scalajs_react_util_EffectCallback$callback$.prototype.japgolly$scalajs$react$util$Monad$_setter_$unit_$eq__O__V = (function(x$0) {
 });
-$c_Ljapgolly_scalajs_react_util_EffectCallback$callback$.prototype.dispatch__O__V = (function(fa) {
-  $f_Ljapgolly_scalajs_react_util_Effect$Sync$WithDefaultDispatch__dispatch__O__V(this, fa);
-});
 $c_Ljapgolly_scalajs_react_util_EffectCallback$callback$.prototype.runSync__F0__O = (function(f) {
   var ev$15 = $n(f).apply__O();
   var CallbackTo_this = ((ev$15 === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(ev$15)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
   var this$2 = $n(CallbackTo_this);
   return $m_Ljapgolly_scalajs_react_util_Trampoline$().run__Ljapgolly_scalajs_react_util_Trampoline__O(this$2);
-});
-$c_Ljapgolly_scalajs_react_util_EffectCallback$callback$.prototype.isEmpty__O__Z = (function(f) {
-  var f$1 = ((f === null) ? null : $n($as_Ljapgolly_scalajs_react_callback_CallbackTo(f)).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
-  var this$ = $m_Ljapgolly_scalajs_react_callback_Callback$package$Callback$().Ljapgolly_scalajs_react_callback_Callback$package$Callback$__f_empty;
-  return (f$1 === this$);
 });
 $c_Ljapgolly_scalajs_react_util_EffectCallback$callback$.prototype.delay__F0__O = (function(a) {
   return new $c_Ljapgolly_scalajs_react_callback_CallbackTo(new $c_Ljapgolly_scalajs_react_callback_CallbackTo(($m_Ljapgolly_scalajs_react_util_Trampoline$(), new $c_Ljapgolly_scalajs_react_util_Trampoline$Delay(a))).Ljapgolly_scalajs_react_callback_CallbackTo__f_trampoline);
@@ -13326,18 +12723,10 @@ function $asArrayOf_Ljapgolly_scalajs_react_component_Generic$MountedWithRoot(ob
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate(raw, prevProps, prevState, snapshot, evidence$1, evidence$2) {
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_f = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_a = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate__f_raw = null;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate__f_prevProps = null;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate__f_prevState = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate__f_snapshot = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate__f_evidence$1 = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate__f_raw = raw;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate__f_prevProps = prevProps;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate__f_prevState = prevState;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate__f_snapshot = snapshot;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate__f_evidence$1 = evidence$1;
   $ct_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__Ljapgolly_scalajs_react_facade_React$Component__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__(this, raw, evidence$1, evidence$2);
 }
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate.prototype = new $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base();
@@ -13346,9 +12735,6 @@ $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate.proto
 function $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate() {
 }
 $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate.prototype = $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate.prototype;
-$c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate.prototype.modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O = (function(mod, callback, G) {
-  return $f_Ljapgolly_scalajs_react_component_builder_LifecycleF$StateW__modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O(this, mod, callback, G);
-});
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate.prototype.toString__T = (function() {
   return $m_Ljapgolly_scalajs_react_component_builder_LifecycleF$().japgolly$scalajs$react$component$builder$LifecycleF$$$wrapTostring__T__T((((((((("ComponentDidUpdate(props: " + this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate__f_prevProps) + " \u2192 ") + $n(this.mountedImpure__Ljapgolly_scalajs_react_component_Scala$MountedWithRoot()).props__O()) + ", state: ") + this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate__f_prevState) + " \u2192 ") + $n(this.mountedImpure__Ljapgolly_scalajs_react_component_Scala$MountedWithRoot()).state__O()) + ")"));
 });
@@ -13367,12 +12753,6 @@ var $d_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidUpdate =
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillMount(raw, evidence$1, evidence$2) {
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_f = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_a = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillMount__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillMount__f_evidence$1 = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillMount__f_raw = raw;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillMount__f_evidence$1 = evidence$1;
   $ct_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__Ljapgolly_scalajs_react_facade_React$Component__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__(this, raw, evidence$1, evidence$2);
 }
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillMount.prototype = new $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base();
@@ -13381,9 +12761,6 @@ $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillMount.proto
 function $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillMount() {
 }
 $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillMount.prototype = $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillMount.prototype;
-$c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillMount.prototype.modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O = (function(mod, callback, G) {
-  return $f_Ljapgolly_scalajs_react_component_builder_LifecycleF$StateW__modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O(this, mod, callback, G);
-});
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillMount.prototype.toString__T = (function() {
   return $m_Ljapgolly_scalajs_react_component_builder_LifecycleF$().japgolly$scalajs$react$component$builder$LifecycleF$$$wrapTostring__T__T((((("ComponentWillMount(props: " + $n(this.mountedImpure__Ljapgolly_scalajs_react_component_Scala$MountedWithRoot()).props__O()) + ", state: ") + $f_Ljapgolly_scalajs_react_component_builder_LifecycleF$StateRW__state__O(this)) + ")"));
 });
@@ -13521,25 +12898,15 @@ $c_Ljapgolly_scalajs_react_component_Template$MountedMapped.prototype.props__O =
 $c_Ljapgolly_scalajs_react_component_Template$MountedMapped.prototype.state__O = (function() {
   return $f_Ljapgolly_scalajs_react_util_Effect$UnsafeSync__transSync__F0__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__O($n(this.Ljapgolly_scalajs_react_component_Template$MountedMapped__f_ft), new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d((() => $n($n(this.Ljapgolly_scalajs_react_component_Template$MountedMapped__f_ls).Ljapgolly_scalajs_react_internal_Lens__f_get).apply__O__O($n(this.Ljapgolly_scalajs_react_component_Template$MountedMapped__f_from).state__O()))), $m_Ljapgolly_scalajs_react_util_Effect$UnsafeSync$().id__Ljapgolly_scalajs_react_util_Effect$UnsafeSync());
 });
-$c_Ljapgolly_scalajs_react_component_Template$MountedMapped.prototype.modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O = (function(f, callback, G) {
-  return $f_Ljapgolly_scalajs_react_util_Effect$UnsafeSync__transSync__F0__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__O($n(this.Ljapgolly_scalajs_react_component_Template$MountedMapped__f_ft), new $c_sjsr_AnonFunction0_$$Lambda$2bf0f8dc580d6edeb2d6a336c52a1bab3049702d((() => {
-    $n(this.Ljapgolly_scalajs_react_component_Template$MountedMapped__f_from).modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O($as_F1($n($n(this.Ljapgolly_scalajs_react_component_Template$MountedMapped__f_ls).Ljapgolly_scalajs_react_internal_Lens__f_mod).apply__O__O(f)), callback, G);
-  })), $m_Ljapgolly_scalajs_react_util_Effect$UnsafeSync$().id__Ljapgolly_scalajs_react_util_Effect$UnsafeSync());
-});
 $c_Ljapgolly_scalajs_react_component_Template$MountedMapped.prototype.withEffect__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_component_Generic$MountedWithRoot = (function(t) {
   return this.mapped__F1__Ljapgolly_scalajs_react_internal_Lens__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__Ljapgolly_scalajs_react_component_Generic$MountedWithRoot(this.Ljapgolly_scalajs_react_component_Template$MountedMapped__f_mp, this.Ljapgolly_scalajs_react_component_Template$MountedMapped__f_ls, t, this.Ljapgolly_scalajs_react_component_Template$MountedMapped__f_at);
 });
-$c_Ljapgolly_scalajs_react_component_Template$MountedMapped.prototype.withAsyncEffect__Ljapgolly_scalajs_react_util_Effect$Async__Ljapgolly_scalajs_react_component_Generic$MountedWithRoot = (function(t) {
-  return this.mapped__F1__Ljapgolly_scalajs_react_internal_Lens__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__Ljapgolly_scalajs_react_component_Generic$MountedWithRoot(this.Ljapgolly_scalajs_react_component_Template$MountedMapped__f_mp, this.Ljapgolly_scalajs_react_component_Template$MountedMapped__f_ls, this.Ljapgolly_scalajs_react_component_Template$MountedMapped__f_ft, t);
-});
 function $ct_Ljapgolly_scalajs_react_component_Template$MountedWithRoot__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__($thiz, ft, at) {
-  $thiz.Ljapgolly_scalajs_react_component_Template$MountedWithRoot__f_ft = ft;
   $thiz.Ljapgolly_scalajs_react_component_Template$MountedWithRoot__f_at = at;
   return $thiz;
 }
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_Template$MountedWithRoot() {
-  this.Ljapgolly_scalajs_react_component_Template$MountedWithRoot__f_ft = null;
   this.Ljapgolly_scalajs_react_component_Template$MountedWithRoot__f_at = null;
 }
 $c_Ljapgolly_scalajs_react_component_Template$MountedWithRoot.prototype = new $h_O();
@@ -13552,24 +12919,10 @@ $c_Ljapgolly_scalajs_react_component_Template$MountedWithRoot.prototype.withEffe
   var this$1 = $m_Ljapgolly_scalajs_react_util_Util$();
   return this.mapped__F1__Ljapgolly_scalajs_react_internal_Lens__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__Ljapgolly_scalajs_react_component_Generic$MountedWithRoot(this$1.Ljapgolly_scalajs_react_util_Util$__f_identity, $m_Ljapgolly_scalajs_react_internal_Lens$().Ljapgolly_scalajs_react_internal_Lens$__f_idInstance, f1, this.Ljapgolly_scalajs_react_component_Template$MountedWithRoot__f_at);
 });
-$c_Ljapgolly_scalajs_react_component_Template$MountedWithRoot.prototype.withAsyncEffect__Ljapgolly_scalajs_react_util_Effect$Async__Ljapgolly_scalajs_react_component_Generic$MountedWithRoot = (function(a1) {
-  var this$1 = $m_Ljapgolly_scalajs_react_util_Util$();
-  return this.mapped__F1__Ljapgolly_scalajs_react_internal_Lens__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__Ljapgolly_scalajs_react_component_Generic$MountedWithRoot(this$1.Ljapgolly_scalajs_react_util_Util$__f_identity, $m_Ljapgolly_scalajs_react_internal_Lens$().Ljapgolly_scalajs_react_internal_Lens$__f_idInstance, this.Ljapgolly_scalajs_react_component_Template$MountedWithRoot__f_ft, a1);
-});
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch(raw, rawError, rawInfo, evidence$1, evidence$2) {
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_f = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_a = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch__f_rawError = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch__f_rawInfo = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch__f_evidence$1 = null;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch__f_error = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch__f_raw = raw;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch__f_rawError = rawError;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch__f_rawInfo = rawInfo;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch__f_evidence$1 = evidence$1;
   $ct_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__Ljapgolly_scalajs_react_facade_React$Component__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__(this, raw, evidence$1, evidence$2);
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch__f_error = new $c_Ljapgolly_scalajs_react_ReactCaughtError(rawError, rawInfo);
 }
@@ -13579,9 +12932,6 @@ $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch.protot
 function $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch() {
 }
 $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch.prototype = $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch.prototype;
-$c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch.prototype.modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O = (function(mod, callback, G) {
-  return $f_Ljapgolly_scalajs_react_component_builder_LifecycleF$StateW__modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O(this, mod, callback, G);
-});
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch.prototype.toString__T = (function() {
   return $m_Ljapgolly_scalajs_react_component_builder_LifecycleF$().japgolly$scalajs$react$component$builder$LifecycleF$$$wrapTostring__T__T((("ComponentDidCatch(" + $n(this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch__f_error).rawErrorString__T()) + ")"));
 });
@@ -13601,12 +12951,6 @@ var $d_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidCatch = 
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount(raw, evidence$1, evidence$2) {
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_f = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_a = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount__f_evidence$1 = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount__f_raw = raw;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount__f_evidence$1 = evidence$1;
   $ct_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__Ljapgolly_scalajs_react_facade_React$Component__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__(this, raw, evidence$1, evidence$2);
 }
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount.prototype = new $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base();
@@ -13615,9 +12959,6 @@ $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount.protot
 function $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount() {
 }
 $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount.prototype = $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount.prototype;
-$c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount.prototype.modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O = (function(mod, callback, G) {
-  return $f_Ljapgolly_scalajs_react_component_builder_LifecycleF$StateW__modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O(this, mod, callback, G);
-});
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount.prototype.toString__T = (function() {
   return $m_Ljapgolly_scalajs_react_component_builder_LifecycleF$().japgolly$scalajs$react$component$builder$LifecycleF$$$wrapTostring__T__T((((("ComponentDidMount(props: " + $n(this.mountedImpure__Ljapgolly_scalajs_react_component_Scala$MountedWithRoot()).props__O()) + ", state: ") + $f_Ljapgolly_scalajs_react_component_builder_LifecycleF$StateRW__state__O(this)) + ")"));
 });
@@ -13637,14 +12978,8 @@ var $d_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentDidMount = 
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps(raw, nextProps, evidence$1, evidence$2) {
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_f = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_a = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps__f_raw = null;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps__f_nextProps = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps__f_evidence$1 = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps__f_raw = raw;
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps__f_nextProps = nextProps;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps__f_evidence$1 = evidence$1;
   $ct_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__Ljapgolly_scalajs_react_facade_React$Component__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__(this, raw, evidence$1, evidence$2);
 }
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps.prototype = new $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base();
@@ -13653,9 +12988,6 @@ $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProp
 function $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps() {
 }
 $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps.prototype = $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps.prototype;
-$c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps.prototype.modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O = (function(mod, callback, G) {
-  return $f_Ljapgolly_scalajs_react_component_builder_LifecycleF$StateW__modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O(this, mod, callback, G);
-});
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps.prototype.toString__T = (function() {
   return $m_Ljapgolly_scalajs_react_component_builder_LifecycleF$().japgolly$scalajs$react$component$builder$LifecycleF$$$wrapTostring__T__T((((((("ComponentWillReceiveProps(props: " + $n(this.mountedImpure__Ljapgolly_scalajs_react_component_Scala$MountedWithRoot()).props__O()) + " \u2192 ") + this.Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceiveProps__f_nextProps) + ", state: ") + $f_Ljapgolly_scalajs_react_component_builder_LifecycleF$StateRW__state__O(this)) + ")"));
 });
@@ -13675,12 +13007,6 @@ var $d_Ljapgolly_scalajs_react_component_builder_LifecycleF$ComponentWillReceive
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope(raw, evidence$1, evidence$2) {
   this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_f = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__f_a = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope__f_raw = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope__f_evidence$1 = null;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope__f_raw = raw;
-  this.Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope__f_evidence$1 = evidence$1;
   $ct_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base__Ljapgolly_scalajs_react_facade_React$Component__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__(this, raw, evidence$1, evidence$2);
 }
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope.prototype = new $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$Base();
@@ -13689,9 +13015,6 @@ $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope.prototype.co
 function $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope() {
 }
 $h_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope.prototype = $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope.prototype;
-$c_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope.prototype.modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O = (function(mod, callback, G) {
-  return $f_Ljapgolly_scalajs_react_component_builder_LifecycleF$StateW__modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O(this, mod, callback, G);
-});
 $c_Ljapgolly_scalajs_react_component_builder_LifecycleF$RenderScope.prototype.toString__T = (function() {
   return $m_Ljapgolly_scalajs_react_component_builder_LifecycleF$().japgolly$scalajs$react$component$builder$LifecycleF$$$wrapTostring__T__T((((("Render(props: " + $n(this.mountedImpure__Ljapgolly_scalajs_react_component_Scala$MountedWithRoot()).props__O()) + ", state: ") + $f_Ljapgolly_scalajs_react_component_builder_LifecycleF$StateRW__state__O(this)) + ")"));
 });
@@ -13841,7 +13164,6 @@ function $asArrayOf_sci_Seq(obj, depth) {
 }
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_Js$$anon$3(r$2) {
-  this.Ljapgolly_scalajs_react_component_Template$MountedWithRoot__f_ft = null;
   this.Ljapgolly_scalajs_react_component_Template$MountedWithRoot__f_at = null;
   this.Ljapgolly_scalajs_react_component_Js$$anon$3__f_raw = null;
   var $x_1 = $m_Ljapgolly_scalajs_react_util_Effect$UnsafeSync$().id__Ljapgolly_scalajs_react_util_Effect$UnsafeSync();
@@ -13864,18 +13186,11 @@ $c_Ljapgolly_scalajs_react_component_Js$$anon$3.prototype.props__sjs_js_Object =
 $c_Ljapgolly_scalajs_react_component_Js$$anon$3.prototype.state__sjs_js_Object = (function() {
   return this.Ljapgolly_scalajs_react_component_Js$$anon$3__f_raw.state;
 });
-$c_Ljapgolly_scalajs_react_component_Js$$anon$3.prototype.modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__V = (function(mod, callback, G) {
-  var jsFn1 = $m_sjs_js_Any$().fromFunction1__F1__sjs_js_Function1(mod);
-  this.Ljapgolly_scalajs_react_component_Js$$anon$3__f_raw.setState(jsFn1, $f_Ljapgolly_scalajs_react_util_Effect$Dispatch$WithDefaults__dispatchFn__F0__sjs_js_Function0($n(G), callback));
-});
 $c_Ljapgolly_scalajs_react_component_Js$$anon$3.prototype.props__O = (function() {
   return this.props__sjs_js_Object();
 });
 $c_Ljapgolly_scalajs_react_component_Js$$anon$3.prototype.state__O = (function() {
   return this.state__sjs_js_Object();
-});
-$c_Ljapgolly_scalajs_react_component_Js$$anon$3.prototype.modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O = (function(mod, callback, G) {
-  this.modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__V(mod, callback, G);
 });
 $c_Ljapgolly_scalajs_react_component_Js$$anon$3.prototype.mapped__F1__Ljapgolly_scalajs_react_internal_Lens__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__Ljapgolly_scalajs_react_component_Generic$MountedWithRoot = (function(mp, ls, ft, at) {
   return new $c_Ljapgolly_scalajs_react_component_Js$$anon$4(this, mp, ls, ft, at);
@@ -13943,7 +13258,6 @@ var $d_Ljapgolly_scalajs_react_component_Js$$anon$4 = new $TypeData().initClass(
 }));
 /** @constructor */
 function $c_Ljapgolly_scalajs_react_component_Scala$$anon$1(x$1) {
-  this.Ljapgolly_scalajs_react_component_Template$MountedWithRoot__f_ft = null;
   this.Ljapgolly_scalajs_react_component_Template$MountedWithRoot__f_at = null;
   this.Ljapgolly_scalajs_react_component_Scala$$anon$1__f_x$2 = null;
   this.Ljapgolly_scalajs_react_component_Scala$$anon$1__f_js = null;
@@ -13972,17 +13286,6 @@ $c_Ljapgolly_scalajs_react_component_Scala$$anon$1.prototype.props__O = (functio
 });
 $c_Ljapgolly_scalajs_react_component_Scala$$anon$1.prototype.state__O = (function() {
   return $n(this.Ljapgolly_scalajs_react_component_Scala$$anon$1__f_x$2).state__O().a;
-});
-$c_Ljapgolly_scalajs_react_component_Scala$$anon$1.prototype.modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__jl_Void = (function(mod, callback, G) {
-  return $as_jl_Void($n(this.Ljapgolly_scalajs_react_component_Scala$$anon$1__f_x$2).modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O(new $c_sjsr_AnonFunction1_$$Lambda$412915ce24663401f4bc24349a746e1dbd693dc1(((s) => {
-    $m_Ljapgolly_scalajs_react_internal_Box$();
-    var value = $n(mod).apply__O__O(s.a);
-    var fields = $m_sr_ScalaRunTime$().wrapRefArray__AO__sci_ArraySeq(new ($d_T2.getArrayOf().constr)([new $c_T2("a", value)]));
-    return $m_sjs_js_special_package$().objectLiteral__sci_Seq__sjs_js_Object(fields);
-  })), callback, G));
-});
-$c_Ljapgolly_scalajs_react_component_Scala$$anon$1.prototype.modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__O = (function(mod, callback, G) {
-  return this.modState__F1__F0__Ljapgolly_scalajs_react_util_Effect$Dispatch__jl_Void(mod, callback, G);
 });
 $c_Ljapgolly_scalajs_react_component_Scala$$anon$1.prototype.mapped__F1__Ljapgolly_scalajs_react_internal_Lens__Ljapgolly_scalajs_react_util_Effect$UnsafeSync__Ljapgolly_scalajs_react_util_Effect$Async__Ljapgolly_scalajs_react_component_Generic$MountedWithRoot = (function(mp, ls, ft, at) {
   return new $c_Ljapgolly_scalajs_react_component_Scala$$anon$2(this, mp, ls, ft, at);

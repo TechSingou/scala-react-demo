@@ -1,27 +1,27 @@
 [0m[[0m[0minfo[0m] [0m[0mFast optimizing /home/asa102/Documents/Scala & Play Review/scalajs-react-demo/target/scala-3.3.3/scalajs-react-demo-fastopt[0m
-[0m[[0m[0mdebug[0m] [0m[0mLinker: Compute reachability: 113252 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mLinker: Assemble LinkedClasses: 30502 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mLinker: 173534 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mDesugarer: Desugar: 8349 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mDesugarer: 8447 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mLinker: Compute reachability: 21516 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mLinker: Assemble LinkedClasses: 9331 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mLinker: 47317 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mDesugarer: Desugar: 1290 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mDesugarer: 1361 us[0m
 [0m[[0m[0mdebug[0m] [0m[0mOptimizer: Batch mode: false[0m
-[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Incremental part: 35387 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Elidable constructors: 1999 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Optimizing 59 methods.[0m
-[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Optimizer part: 93481 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mOptimizer: 136614 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mRefiner: Compute reachability: 34668 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mRefiner: Assemble LinkedClasses: 11241 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mRefiner: 46602 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Calculate Dependency Info: 930 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Analyze Modules: 116 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Assemble Modules: 4121 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: 5376 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mEmitter: Generate Classes: 47804 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mEmitter: Write trees: 1047 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mEmitter: Class tree cache stats: reused: 463 -- invalidated: 10[0m
-[0m[[0m[0mdebug[0m] [0m[0mEmitter: Method tree cache stats: reused: 1143 -- invalidated: 19[0m
-[0m[[0m[0mdebug[0m] [0m[0mEmitter: Pre prints: 39[0m
-[0m[[0m[0mdebug[0m] [0m[0mEmitter: 66387 us[0m
-[0m[[0m[0mdebug[0m] [0m[0mBasicBackend: Write result: 31591 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Incremental part: 8985 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Elidable constructors: 854 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Optimizing 13 methods.[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: Optimizer part: 3086 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mOptimizer: 16979 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mRefiner: Compute reachability: 11929 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mRefiner: Assemble LinkedClasses: 3747 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mRefiner: 16438 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Calculate Dependency Info: 316 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Analyze Modules: 77 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: Assemble Modules: 462 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mModule Splitter: 979 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Generate Classes: 9637 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Write trees: 514 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Class tree cache stats: reused: 453 -- invalidated: 4[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Method tree cache stats: reused: 1086 -- invalidated: 7[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: Pre prints: 15[0m
+[0m[[0m[0mdebug[0m] [0m[0mEmitter: 14985 us[0m
+[0m[[0m[0mdebug[0m] [0m[0mBasicBackend: Write result: 8761 us[0m
 [0m[[0m[0mdebug[0m] [0m[0mBasicBackend: total modules: 1; re-written: 1[0m

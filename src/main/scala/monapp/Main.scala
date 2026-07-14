@@ -6,6 +6,10 @@ import japgolly.scalajs.react.vdom.html_<^._
 
 object Main {
 
+  case class AccountState(
+      balance: Int
+  )
+
   val MainLayout = ScalaComponent
     .builder[Unit]("MainLayout")
     .render(_ =>
