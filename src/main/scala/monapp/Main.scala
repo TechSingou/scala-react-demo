@@ -24,12 +24,15 @@ object Main {
     .render_P(profile =>
       <.div(
         ^.className := "container",
-        <.p(profile.name),
+        <.h2(profile.name),
         <.p(profile.job),
-        <.p(s"${profile.age} ans")
+        <.small(s"${profile.age} ans")
       )
     )
     .build
+
+  val singou = Profile(name = "Singou", job = "Developpeur Scala", age = 27)
+  val fatou = Profile(name = "Fatou", job = "UX Designer", age = 24)
 
   val MainLayout = ScalaComponent
     .builder[Unit]("MainLayout")
@@ -37,9 +40,9 @@ object Main {
       <.div(
         ^.className := "app-container",
         <.p("------------------------------------------------"),
-        ProfileCardComponent(Profile("Singou", "Developpeur Scala", 27)),
+        ProfileCardComponent(singou),
         <.p("------------------------------------------------"),
-        ProfileCardComponent(Profile("Fatou", "UX Designer", 24)),
+        ProfileCardComponent(fatou),
         <.p("------------------------------------------------")
       )
     )
