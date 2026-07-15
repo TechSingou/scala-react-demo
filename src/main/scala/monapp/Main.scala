@@ -23,8 +23,8 @@ object Main {
             // The browser sends an event object instead of a raw String.
             // This gives access to the context of the event
             // (target, key pressed, modifiers, etc.), not only the current value.
-            $.modState { state =>
-              state.copy(
+            $.modState { oldState =>
+              oldState.copy(
                 name = e.target.value
               )
             }
@@ -69,7 +69,7 @@ object Main {
 // use of .ctor : to build an instance of a component with it props.
 // use of .zipWithIndex : To transform an item of a list int a pair (item,index)
 // case (profile, index) is destructuring to leverage pattern matching
-// The Backend is the logical part of the component
+// Backend contains the component logic. BackendScope gives access to props, state and lifecycle operations.
 // $ is called backend scope, it gives us acces to the component ($.modState, $.setState, $.props,$.state)
 // It a best practice to use case class as props to make the code easy to involve
-// ScalaFnComponent is a modern way of creating React Components
+// ScalaFnComponent creates React Function Components. It is the modern API inspired by React Hooks.
