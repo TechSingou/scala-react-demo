@@ -10,7 +10,7 @@ object Main {
       name: String
   )
 
-  case class LoginState(
+  case class LoginForm(
       email: String,
       password: String
   )
@@ -42,7 +42,7 @@ object Main {
 
   val LoginFormComponent = ScalaComponent
     .builder[Unit]("LoginForm")
-    .initialState(LoginState(email = "", password = ""))
+    .initialState(LoginForm(email = "", password = ""))
     .renderS(($, state) => {
       val isValid = state.email.nonEmpty && state.password.nonEmpty
       <.div(
@@ -61,7 +61,7 @@ object Main {
         ),
         <.label("Mot de passe"),
         <.input(
-          ^.tpe := "email",
+          ^.tpe := "password",
           ^.value := state.password,
           ^.onChange ==> { (e: ReactEventFromInput) =>
             $.modState { oldState =>
