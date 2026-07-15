@@ -17,16 +17,23 @@ object Main {
       <.div(
         <.h3(s"Nom actuel : "),
         <.p(state.currentName),
-        ChangeNameButton(() => $.modState(_.copy(currentName = "Fatou")))
+        ChangeNameButton(
+          Props(onChangeName = $.modState(_.copy(currentName = "Fatou")))
+        )
       )
     )
     .build
 
+  // Props for the child component
+  case class Props(
+      onChangeName: Callback
+  )
+
   val ChangeNameButton = ScalaComponent
-    .builder[() => Callback]("ChangeNameButton")
-    .render_P(callback =>
+    .builder[Props]("ChangeNameButton")
+    .render_P(props =>
       <.button(
-        ^.onClick --> callback(),
+        ^.onClick --> props.onChangeName,
         "Changer le nom"
       )
     )
