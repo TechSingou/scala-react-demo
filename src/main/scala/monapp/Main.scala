@@ -73,3 +73,7 @@ object Main {
 // use of .ctor : to build an instance of a component with it props.
 // use of .zipWithIndex : To transform an item of a list int a pair (item,index)
 // case (profile, index) is destructuring to leverage pattern matching
+// The Backend is the logical part of the component
+// $ is called backend scope, it gives us acces to the component ($.modState, $.setState, $.props,$.state)
+// It a best practice to use case class as props to make the code easy to involve
+// ScalaFnComponent is a modern way of creating React Components
