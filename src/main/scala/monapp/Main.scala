@@ -6,35 +6,31 @@ import japgolly.scalajs.react.vdom.html_<^._
 
 object Main {
 
-  case class State(
-      currentName: String
+  case class FormState(
+      name: String
   )
 
-  val ParentComponent = ScalaComponent
-    .builder[Unit]("ParentComponent")
-    .initialState(State(currentName = "Singou"))
+  val FormComponent = ScalaComponent
+    .builder[Unit]("FormComponent")
+    .initialState(FormState(name = ""))
     .renderS(($, state) =>
       <.div(
-        <.h3(s"Nom actuel : "),
-        <.p(state.currentName),
-        ChangeNameButton(
-          Props(onChangeName = $.modState(_.copy(currentName = "Fatou")))
-        )
-      )
-    )
-    .build
-
-  // Props for the child component
-  case class Props(
-      onChangeName: Callback
-  )
-
-  val ChangeNameButton = ScalaComponent
-    .builder[Props]("ChangeNameButton")
-    .render_P(props =>
-      <.button(
-        ^.onClick --> props.onChangeName,
-        "Changer le nom"
+        <.h3("Bienvenue dans votre formulaire"),
+        <.p("Nom : "),
+        <.input(
+          ^.value := state.name,
+          ^.onChange ==> { (e: ReactEventFromInput) =>
+            // The browser sends an event object instead of a raw String.
+            // This gives access to the context of the event
+            // (target, key pressed, modifiers, etc.), not only the current value.
+            $.modState { state =>
+              state.copy(
+                name = e.target.value
+              )
+            }
+          }
+        ),
+        <.p(s"Bonjour ${state.name} !")
       )
     )
     .build
@@ -45,7 +41,7 @@ object Main {
       <.div(
         ^.className := "app-container",
         <.h2("Todo App"),
-        ParentComponent()
+        FormComponent()
       )
     )
     .build
