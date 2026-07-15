@@ -496,13 +496,196 @@ Le State répond à la question :
 
 ---
 
-# À compléter
+# 14. Les Callbacks
 
-- Callback avancé
-- Hooks
-- Router
-- Reusability
-- API REST
-- Context
-- Optimisations
-- Testing
+## Définition
+
+Un `Callback` représente une action qui sera exécutée plus tard.
+
+En Scala.js-React, les callbacks sont principalement utilisés pour répondre aux événements utilisateur (clic, saisie, soumission d'un formulaire, etc.) ou pour permettre à un composant enfant de notifier son parent.
+
+Exemple simple :
+
+```scala
+Callback.log("Bonjour")
+```
+
+---
+
+## Pourquoi les Callbacks existent-ils ?
+
+En React, les données circulent du **parent vers l'enfant** grâce aux **Props**.
+
+Cependant, lorsqu'un utilisateur interagit avec un composant enfant (clic sur un bouton, suppression d'un élément, etc.), c'est généralement le parent qui possède les données à modifier.
+
+Le composant enfant ne modifie donc jamais directement le State du parent.
+
+Il déclenche simplement un Callback fourni par celui-ci.
+
+```
+Parent
+│
+│  Props
+▼
+Enfant
+
+Utilisateur clique
+
+▼
+
+Callback
+
+▼
+
+Parent met à jour son State
+```
+
+Cette architecture garantit un flux de données clair et prévisible.
+
+---
+
+## Exemple
+
+### Parent
+
+```scala
+case class Props(
+  onChangeName: Callback
+)
+```
+
+### Enfant
+
+```scala
+<.button(
+  ^.onClick --> props.onChangeName,
+  "Changer le nom"
+)
+```
+
+Le composant enfant ne connaît pas la logique métier.
+
+Il se contente de signaler qu'un événement s'est produit.
+
+---
+
+## Callback vs Fonction
+
+Il est important de distinguer une fonction Scala d'un `Callback`.
+
+Une fonction :
+
+```scala
+() => Callback
+```
+
+est une fonction qui, lorsqu'elle est appelée, retourne un `Callback`.
+
+Un Callback :
+
+```scala
+Callback
+```
+
+représente directement une action exécutable par Scala.js-React.
+
+Dans la plupart des cas, lorsqu'un composant doit simplement déclencher une action, on préfère passer directement un `Callback` dans les Props plutôt qu'une fonction retournant un `Callback`.
+
+Par exemple :
+
+```scala
+case class Props(
+  onChangeName: Callback
+)
+```
+
+est généralement préférable à :
+
+```scala
+case class Props(
+  onChangeName: () => Callback
+)
+```
+
+---
+
+## Flux des données
+
+React suit toujours le même principe :
+
+```
+Les données descendent.
+
+Parent
+    │
+    ▼
+ Props
+    │
+    ▼
+ Enfant
+```
+
+Les événements remontent :
+
+```
+Enfant
+    │
+    ▼
+ Callback
+    │
+    ▼
+ Parent
+```
+
+On résume souvent cela par la phrase :
+
+> **Data flows down, events flow up.**
+
+---
+
+## Bonnes pratiques
+
+- Utiliser les Callbacks pour remonter les événements vers le parent.
+- Garder le State dans le composant qui possède réellement les données.
+- Préférer une `case class Props` pour transmettre plusieurs informations.
+- Passer directement un `Callback` lorsque cela suffit.
+
+---
+
+## Erreurs fréquentes
+
+❌ Modifier directement le State d'un parent depuis un composant enfant.
+
+❌ Faire porter la logique métier au composant enfant.
+
+Le rôle de l'enfant est uniquement de signaler un événement.
+
+---
+
+## Ce que nous avons découvert
+
+- `Callback`
+- `onClick -->`
+- Communication Enfant → Parent
+- Flux unidirectionnel des données
+- `BackendScope`
+- Différence entre fonction et `Callback`
+
+---
+
+## À retenir
+
+- Les Props servent à transmettre des données.
+- Les Callbacks servent à transmettre des événements.
+- Le parent reste propriétaire du State.
+- L'enfant ne fait qu'informer le parent qu'une action a eu lieu.
+
+---
+
+## Liens avec d'autres frameworks
+
+| Scala.js-React | React (JS)            | Angular                      | Flutter                   |
+| -------------- | --------------------- | ---------------------------- | ------------------------- |
+| `Callback`     | Fonction (`() => {}`) | `@Output()` + `EventEmitter` | Callback (`VoidCallback`) |
+
+Le principe est identique dans tous ces frameworks : le composant enfant ne modifie pas directement l'état du parent, il lui envoie un signal.
