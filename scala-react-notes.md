@@ -689,3 +689,366 @@ Le rôle de l'enfant est uniquement de signaler un événement.
 | `Callback`     | Fonction (`() => {}`) | `@Output()` + `EventEmitter` | Callback (`VoidCallback`) |
 
 Le principe est identique dans tous ces frameworks : le composant enfant ne modifie pas directement l'état du parent, il lui envoie un signal.
+
+---
+
+# 15. Les formulaires contrôlés (Controlled Components)
+
+## Définition
+
+Un formulaire contrôlé est un formulaire dont les valeurs sont entièrement pilotées par le **State** du composant.
+
+Le DOM ne stocke jamais la valeur comme source de vérité.
+
+C'est toujours le State qui décide de ce qui est affiché.
+
+```
+Utilisateur
+
+      │
+      ▼
+
+Saisie dans un champ
+
+      │
+      ▼
+
+onChange
+
+      │
+      ▼
+
+State
+
+      │
+      ▼
+
+React re-render
+
+      │
+      ▼
+
+Input mis à jour
+```
+
+---
+
+## Pourquoi les formulaires contrôlés existent-ils ?
+
+Dans un formulaire HTML classique, la valeur est stockée directement dans le navigateur.
+
+En React, le navigateur devient simplement un affichage.
+
+La véritable donnée est conservée dans le State.
+
+Cela permet :
+
+- une validation plus simple ;
+- une synchronisation des données ;
+- un comportement prévisible ;
+- un contrôle complet du formulaire.
+
+---
+
+## Exemple
+
+```scala
+case class FormState(
+    name: String
+)
+
+.initialState(
+    FormState(name = "")
+)
+```
+
+Champ contrôlé :
+
+```scala
+<.input(
+    ^.value := state.name,
+    ^.onChange ==> { (e: ReactEventFromInput) =>
+        $.modState(_.copy(
+            name = e.target.value
+        ))
+    }
+)
+```
+
+---
+
+## Les événements
+
+Contrairement à `onClick`, `onChange` reçoit un objet représentant l'événement.
+
+```scala
+ReactEventFromInput
+```
+
+La valeur saisie est accessible via :
+
+```scala
+e.target.value
+```
+
+L'événement contient également d'autres informations utiles :
+
+- élément HTML concerné ;
+- touches clavier ;
+- modificateurs (`Ctrl`, `Shift`, etc.) ;
+- contexte de l'action.
+
+---
+
+## Cycle de rendu React
+
+Lorsqu'un utilisateur tape un caractère :
+
+```
+Utilisateur
+
+↓
+
+onChange
+
+↓
+
+ReactEventFromInput
+
+↓
+
+State
+
+↓
+
+Render
+
+↓
+
+Nouvel affichage
+```
+
+Cette boucle est appelée **React Rendering Cycle**.
+
+---
+
+## Bonnes pratiques
+
+- Toujours utiliser un champ contrôlé (`value` + `onChange`).
+- Utiliser une `case class` pour représenter le formulaire.
+- Garder le State comme unique source de vérité.
+- Utiliser `copy()` pour modifier le State.
+
+---
+
+## Erreurs fréquentes
+
+❌ Lire directement la valeur du DOM.
+
+❌ Modifier directement le State.
+
+❌ Mélanger un champ contrôlé et non contrôlé.
+
+---
+
+## Ce que nous avons découvert
+
+- `ReactEventFromInput`
+- `^.value`
+- `^.onChange`
+- `<.input`
+- `<.label`
+- `^.tpe`
+- React Rendering Cycle
+
+---
+
+## À retenir
+
+Le DOM affiche les données.
+
+Le State possède les données.
+
+Le champ HTML n'est qu'une représentation du State.
+
+---
+
+## Liens avec d'autres frameworks
+
+| Scala.js-React | React (JS)           | Angular                  | Flutter               |
+| -------------- | -------------------- | ------------------------ | --------------------- |
+| Champ contrôlé | Controlled Component | Reactive Forms / ngModel | TextEditingController |
+
+---
+
+# 16. Le Derived State
+
+## Définition
+
+Le **Derived State** (État dérivé) est une information calculée à partir du State existant.
+
+Elle ne doit généralement pas être stockée dans le State.
+
+---
+
+## Exemple
+
+État :
+
+```scala
+case class LoginState(
+    email: String,
+    password: String
+)
+```
+
+Calcul :
+
+```scala
+val isValid =
+    state.email.nonEmpty &&
+    state.password.nonEmpty
+```
+
+`isValid` est dérivé des deux champs.
+
+Il n'a pas besoin d'être stocké.
+
+---
+
+## Pourquoi éviter de stocker un Derived State ?
+
+Si une donnée peut être calculée, la stocker crée un risque d'incohérence.
+
+Exemple incorrect :
+
+```scala
+case class LoginState(
+    email: String,
+    password: String,
+    isValid: Boolean
+)
+```
+
+Il devient alors possible d'obtenir :
+
+```
+email = ""
+password = ""
+isValid = true
+```
+
+Le State est incohérent.
+
+---
+
+## Bonnes pratiques
+
+Toujours préférer le calcul :
+
+```scala
+val isValid =
+    state.email.nonEmpty &&
+    state.password.nonEmpty
+```
+
+plutôt que :
+
+```scala
+state.isValid
+```
+
+lorsque cette valeur est entièrement déductible.
+
+---
+
+## Erreurs fréquentes
+
+❌ Stocker des informations calculables.
+
+❌ Dupliquer des données dans le State.
+
+---
+
+## Ce que nous avons découvert
+
+- Derived State
+- Validation de formulaire
+- `^.disabled`
+- `^.classSet`
+- Calcul local (`val isValid`)
+
+---
+
+## À retenir
+
+Le State doit contenir uniquement les informations nécessaires.
+
+Tout ce qui peut être calculé doit être calculé.
+
+---
+
+## Liens avec d'autres frameworks
+
+Le principe du Derived State est présent dans tous les frameworks modernes :
+
+- React
+- Angular (Signals / Computed)
+- Flutter (getters calculés)
+- Jetpack Compose
+
+---
+
+# Glossaire
+
+## Builder
+
+Objet permettant de construire progressivement un composant `ScalaComponent`.
+
+---
+
+## Props
+
+Données reçues par un composant depuis son parent.
+
+---
+
+## State
+
+Données internes appartenant au composant.
+
+---
+
+## Callback
+
+Action exécutée en réponse à un événement.
+
+---
+
+## BackendScope
+
+Objet représentant le contexte d'un composant. Il permet notamment d'accéder aux Props, au State et aux méthodes de mise à jour (`modState`, `setState`, etc.).
+
+---
+
+## Virtual DOM
+
+Représentation en mémoire de l'interface utilisateur utilisée par React pour calculer les mises à jour du DOM réel.
+
+---
+
+## TagMod
+
+Élément pouvant modifier une balise HTML (attribut, événement, texte, composant, etc.).
+
+---
+
+## Controlled Component
+
+Champ de formulaire dont la valeur est entièrement contrôlée par le State.
+
+---
+
+## Derived State
+
+Information calculée à partir du State, qui ne doit généralement pas être stockée.
