@@ -10,6 +10,11 @@ object Main {
       name: String
   )
 
+  case class LoginState(
+      email: String,
+      password: String
+  )
+
   val FormComponent = ScalaComponent
     .builder[Unit]("FormComponent")
     .initialState(FormState(name = ""))
@@ -35,13 +40,61 @@ object Main {
     )
     .build
 
+  val LoginFormComponent = ScalaComponent
+    .builder[Unit]("LoginForm")
+    .initialState(LoginState(email = "", password = ""))
+    .renderS(($, state) => {
+      val isValid = state.email.nonEmpty && state.password.nonEmpty
+      <.div(
+        <.h3("Formulaire login"),
+        <.label("Email"),
+        <.input(
+          ^.tpe := "email",
+          ^.value := state.email,
+          ^.onChange ==> { (e: ReactEventFromInput) =>
+            $.modState { oldState =>
+              oldState.copy(
+                email = e.target.value
+              )
+            }
+          }
+        ),
+        <.label("Mot de passe"),
+        <.input(
+          ^.tpe := "email",
+          ^.value := state.password,
+          ^.onChange ==> { (e: ReactEventFromInput) =>
+            $.modState { oldState =>
+              oldState.copy(
+                password = e.target.value
+              )
+            }
+          }
+        ),
+        <.button(
+          ^.disabled := !isValid,
+          "Se connecter"
+        ),
+        <.p(
+          ^.classSet(
+            "success-message" -> isValid,
+            "error-message" -> !isValid
+          ),
+          if (isValid) "Connexion prête"
+          else "Veuillez remplir tous les champs."
+        )
+      )
+    })
+    .build
+
   val MainLayout = ScalaComponent
     .builder[Unit]("MainLayout")
     .render(_ =>
       <.div(
         ^.className := "app-container",
         <.h2("Todo App"),
-        FormComponent()
+        FormComponent(),
+        LoginFormComponent()
       )
     )
     .build
