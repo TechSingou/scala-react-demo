@@ -5,12 +5,40 @@ import japgolly.scalajs.react._
 import japgolly.scalajs.react.vdom.html_<^._
 
 object Main {
+
+  case class State(
+      currentName: String
+  )
+
+  val ParentComponent = ScalaComponent
+    .builder[Unit]("ParentComponent")
+    .initialState(State(currentName = "Singou"))
+    .renderS(($, state) =>
+      <.div(
+        <.h3(s"Nom actuel : "),
+        <.p(state.currentName),
+        ChangeNameButton(() => $.modState(_.copy(currentName = "Fatou")))
+      )
+    )
+    .build
+
+  val ChangeNameButton = ScalaComponent
+    .builder[() => Callback]("ChangeNameButton")
+    .render_P(callback =>
+      <.button(
+        ^.onClick --> callback(),
+        "Changer le nom"
+      )
+    )
+    .build
+
   val MainLayout = ScalaComponent
     .builder[Unit]("MainLayout")
     .render(_ =>
       <.div(
         ^.className := "app-container",
-        <.h2("Todo App")
+        <.h2("Todo App"),
+        ParentComponent()
       )
     )
     .build
